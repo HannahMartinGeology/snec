@@ -112,7 +112,7 @@ a:hover { text-decoration-thickness: 2px; }
 .rows strong { font-weight: 600; color: var(--ink); }
 .rows-links li { grid-template-columns: 1fr 1.4fr; }
 .people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.75rem 2rem; }
-.people img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--granite); outline: 1px solid rgb(11 37 69 / .12); outline-offset: -1px; }
+.people img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: var(--granite); outline: 1px solid rgb(11 37 69 / .12); outline-offset: -1px; }
 .people h2 { font-size: 1.125rem; margin-top: .9rem; }
 .person-role { margin-top: .25rem; font-size: 1rem; line-height: 1.45; }
 .person-interests { margin-top: .6rem; font-size: .9375rem; line-height: 1.45; color: var(--muted); }

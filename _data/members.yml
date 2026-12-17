@@ -3,7 +3,7 @@
 # To add someone, copy one block (from "- name" to "link"), paste it at the end, and fill it in.
 #
 # photo      File name of a picture uploaded to assets/images/members, such as jane-doe.jpg.
-#            Square pictures of about 600 by 600 pixels work best.
+#            The whole picture is shown, never cropped. Square ones fill the space best.
 #            Leave it blank ("") to show a gray-blue outline instead.
 # interests  A list in square brackets, separated by commas. Keep the quotation marks.
 # link       Optional web page for the person. Leave it blank ("") for none.
@@ -103,21 +103,21 @@
   job_title: "Research Professor"
   company: "Nevada Geodetic Laboratory, Nevada Bureau of Mines and Geology"
   interests: ["Geodesy", "active crustal deformation", "earthquake hazards"]
-  photo: ""
+  photo: "bill-hammond.jpg"
   link: ""
 
 - name: "Christopher Henry"
   job_title: "Research Geologist Emeritus"
   company: "Nevada Bureau of Mines and Geology"
   interests: ["Geologic mapping", "igneous geology", "geochronology"]
-  photo: ""
+  photo: "christopher-henry.jpg"
   link: ""
 
 - name: "Yu Jiang"
   job_title: "Postdoctoral Researcher"
   company: "Nevada Seismological Laboratory"
   interests: ["Large-scale InSAR", "fault slip inversion", "aseismic deformation"]
-  photo: ""
+  photo: "yu-jiang.jpg"
   link: ""
 
 - name: "Prof. Stratis Karantanellis"

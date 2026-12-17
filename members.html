@@ -7,7 +7,7 @@ intro: Meet the people who make up the Sierra Nevada Earthquake Consortium.
 <section>
   <ul class="people">
     {% for m in site.data.members %}<li>
-      {% if m.photo and m.photo != "" %}<img src="{{ '/assets/images/members/' | append: m.photo | relative_url }}" alt="{{ m.name | escape }}" width="400" height="400" loading="lazy">{% else %}<img src="{{ '/assets/images/members/placeholder.svg' | relative_url }}" alt="" width="400" height="400">{% endif %}
+      {% if m.photo and m.photo != "" %}<img src="{{ '/assets/images/members/' | append: m.photo | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ m.name | escape }}" width="400" height="400" loading="lazy">{% else %}<img src="{{ '/assets/images/members/placeholder.svg' | relative_url }}" alt="" width="400" height="400">{% endif %}
       <h2>{% if m.link and m.link != "" %}<a href="{{ m.link }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h2>
       <p class="person-role">{{ m.job_title }}<br>{{ m.company }}</p>
       {% if m.interests and m.interests.size > 0 %}<p class="person-interests"><strong>Key interests</strong><br>{{ m.interests | join: ", " }}</p>{% endif %}
