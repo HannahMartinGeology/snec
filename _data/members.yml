@@ -124,14 +124,14 @@
   job_title: "Assistant Professor"
   company: "Department of Geological Sciences, Cal State Fullerton"
   interests: ["Geohazards", "remote sensing", "GIS"]
-  photo: ""
+  photo: "stratis-karantanellis.jpg"
   link: ""
 
 - name: "Prof. Graham Kent"
   job_title: "Professor"
   company: "Nevada Seismological Laboratory"
   interests: ["Seismology", "seismic imaging", "Walker Lane fault hazards"]
-  photo: ""
+  photo: "graham-kent.jpg"
   link: ""
 
 - name: "Danielle Kinkel"
