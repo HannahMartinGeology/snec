@@ -145,14 +145,14 @@
   job_title: "Associate Professor"
   company: "Department of Geological Sciences and Engineering, UNR"
   interests: ["Field geology", "earthquake mechanics", "rock friction experiments"]
-  photo: ""
+  photo: "jamie-kirkpatrick.jpg"
   link: ""
 
 - name: "Prof. Rich Koehler"
   job_title: "Associate Professor"
   company: "Nevada Bureau of Mines and Geology"
   interests: ["Paleoseismology", "tectonic geomorphology", "earthquake response"]
-  photo: ""
+  photo: "rich-koehler.jpg"
   link: ""
 
 - name: "Chris Kratt"
