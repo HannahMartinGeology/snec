@@ -1,14 +1,21 @@
 # The "Resources" list on the About page: where SNEC members come from.
 # Leave url blank ("") if there is no website.
-- sector: University departments
+- sector: University departments and centers
   entities:
     - { name: "Department of Geological Sciences and Engineering (UNR)", url: "https://www.unr.edu/geology" }
+    - { name: "Department of Civil and Environmental Engineering (UNR)", url: "https://www.unr.edu/cee" }
+    - { name: "Department of Geological Sciences (Cal State Fullerton)", url: "https://www.fullerton.edu/geology/" }
+    - { name: "Center for Transformative Environmental Monitoring Programs (CTEMPs)", url: "https://ctemps.org/" }
 - sector: State programs
   entities:
-    - { name: "[State program]", url: "" }
+    - { name: "Nevada Bureau of Mines and Geology", url: "https://nbmg.unr.edu/" }
+    - { name: "Nevada Geodetic Laboratory", url: "https://geodesy.unr.edu/" }
+    - { name: "Desert Research Institute", url: "https://www.dri.edu/" }
 - sector: Public sector
   entities:
     - { name: "Nevada Seismological Laboratory", url: "https://www.unr.edu/nevada-seismo-lab" }
+    - { name: "USGS Earthquake Science Center", url: "https://www.usgs.gov/centers/earthquake-science-center" }
+    - { name: "U.S. Bureau of Reclamation", url: "https://www.usbr.gov/" }
 - sector: Private sector
   entities:
-    - { name: "[Example private institution]", url: "" }
+    - { name: "Terēan", url: "https://www.terean.com/" }

@@ -42,3 +42,290 @@
   interests: ["Structural geology", "tectonics", "numerical geodynamics"]
   photo: ""
   link: ""
+
+- name: "Prof. Pat Cashman"
+  job_title: "Professor Emerita"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: ["Field and structural geology", "northern Walker Lane"]
+  photo: ""
+  link: ""
+
+- name: "Guo Chen"
+  job_title: "Postdoctoral Researcher"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: []
+  photo: ""
+  link: ""
+
+- name: "Aren Crandall-Bear"
+  job_title: "Graduate Student"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: []
+  photo: ""
+  link: ""
+
+- name: "Carter Dills"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Ground motion modeling", "paleoseismology", "earthquake-induced landslides"]
+  photo: ""
+  link: ""
+
+- name: "Maggie Duncan"
+  job_title: "Graduate Student"
+  company: "Desert Research Institute"
+  interests: ["Geomorphology", "mountain hydrogeology", "fault-controlled groundwater"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Jim Faulds"
+  job_title: "Professor"
+  company: "Nevada Bureau of Mines and Geology"
+  interests: ["Structural geology", "tectonics", "geothermal"]
+  photo: ""
+  link: ""
+
+- name: "Yair Franco"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Ground motion modeling", "earthquake early warning"]
+  photo: ""
+  link: ""
+
+- name: "Ryan Goldsby"
+  job_title: "Research Scientist, Geologic Mapping Program"
+  company: "Nevada Bureau of Mines and Geology"
+  interests: ["Geologic mapping", "structural geology", "thermochronology"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Bill Hammond"
+  job_title: "Research Professor"
+  company: "Nevada Geodetic Laboratory, Nevada Bureau of Mines and Geology"
+  interests: ["Geodesy", "active crustal deformation", "earthquake hazards"]
+  photo: ""
+  link: ""
+
+- name: "Christopher Henry"
+  job_title: "Research Geologist Emeritus"
+  company: "Nevada Bureau of Mines and Geology"
+  interests: ["Geologic mapping", "igneous geology", "geochronology"]
+  photo: ""
+  link: ""
+
+- name: "Yu Jiang"
+  job_title: "Postdoctoral Researcher"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Large-scale InSAR", "fault slip inversion", "aseismic deformation"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Stratis Karantanellis"
+  job_title: "Assistant Professor"
+  company: "Department of Geological Sciences, Cal State Fullerton"
+  interests: ["Geohazards", "remote sensing", "GIS"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Graham Kent"
+  job_title: "Professor"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Seismology", "seismic imaging", "Walker Lane fault hazards"]
+  photo: ""
+  link: ""
+
+- name: "Danielle Kinkel"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Earthquake early warning", "geoscience education"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Jamie Kirkpatrick"
+  job_title: "Associate Professor"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: ["Field geology", "earthquake mechanics", "rock friction experiments"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Rich Koehler"
+  job_title: "Associate Professor"
+  company: "Nevada Bureau of Mines and Geology"
+  interests: ["Paleoseismology", "tectonic geomorphology", "earthquake response"]
+  photo: ""
+  link: ""
+
+- name: "Chris Kratt"
+  job_title: "Laboratory Coordinator"
+  company: "CTEMPs"
+  interests: ["Gravity", "magnetics", "DAS"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Corné Kreemer"
+  job_title: "Research Professor"
+  company: "Nevada Bureau of Mines and Geology"
+  interests: ["GPS time-series analysis", "seismic hazard", "earthquake statistics"]
+  photo: ""
+  link: ""
+
+- name: "Prof. John Louie"
+  job_title: "Professor Emeritus"
+  company: "Nevada Seismological Laboratory, Terēan"
+  interests: ["Seismic imaging", "velocity models", "ground motion predictions"]
+  photo: ""
+  link: ""
+
+- name: "Dana Marino"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Seismic hazard in Reno urban area", "tectonic geomorphology"]
+  photo: ""
+  link: ""
+
+- name: "Hannah Martin"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Paleoseismology", "tectonic geomorphology", "seismic hazard"]
+  photo: ""
+  link: ""
+
+- name: "Simone Masoch"
+  job_title: "Postdoctoral Researcher"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Structural geology", "deformation mechanisms", "fluid-rock interactions"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Ben Mason"
+  job_title: "Associate Professor"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: ["Geological earthquake engineering", "cascading hazards"]
+  photo: ""
+  link: ""
+
+- name: "Nina Miller"
+  job_title: "Graduate Student"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: ["Geodetic data", "crustal deformation", "geophysics"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Ramin Motamed"
+  job_title: "Professor"
+  company: "Civil and Environmental Engineering, UNR"
+  interests: ["Ground motions", "site response analysis", "liquefaction"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Saeedeh Naziri"
+  job_title: "Teaching Assistant Professor"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: []
+  photo: ""
+  link: ""
+
+- name: "Annie Patton"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Source properties of small earthquakes", "rupture directivity", "moment magnitude"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Floriana Petrone"
+  job_title: "Assistant Professor"
+  company: "Civil and Environmental Engineering, UNR"
+  interests: ["Stochastic safety assessments", "reinforced concrete modelling", "structural damage"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Renmin Pretell"
+  job_title: "Assistant Professor"
+  company: "Civil and Environmental Engineering, UNR"
+  interests: ["Seismic site response", "ground motions", "soil spatial variability and liquefaction effects"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Kathleen Rodrigues"
+  job_title: "Assistant Professor"
+  company: "Desert Research Institute"
+  interests: ["Quaternary geochronology", "geomorphology"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Keri Ryan"
+  job_title: "Chair"
+  company: "Civil and Environmental Engineering, UNR"
+  interests: ["Seismic protection of buildings and bridges", "large shake table tests"]
+  photo: ""
+  link: ""
+
+- name: "Bill Savran"
+  job_title: "Network Manager"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Seismology", "seismic hazard"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Elnaz Seylabi"
+  job_title: "Assistant Professor"
+  company: "Civil and Environmental Engineering, UNR"
+  interests: ["Engineering seismology", "engineering mechanics", "uncertainty quantification"]
+  photo: ""
+  link: ""
+
+- name: "Ken Smith"
+  job_title: "Emeritus"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Earthquake seismology", "networks"]
+  photo: ""
+  link: ""
+
+- name: "Charles Trexler"
+  job_title: "Research Geologist"
+  company: "Earthquake Science Center, USGS"
+  interests: ["Geomorphology", "active tectonics", "structural geology"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Daniel Trugman"
+  job_title: "Associate Professor"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Earthquake seismology"]
+  photo: ""
+  link: ""
+
+- name: "Nicole Wagoner"
+  job_title: "Graduate Student"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: ["Geothermal energy", "subsurface characterization", "geochemistry"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Steve Wesnousky"
+  job_title: "Professor"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Seismic hazard", "neotectonics and earthquake geology in western Nevada-Walker Lane"]
+  photo: ""
+  link: ""
+
+- name: "Prof. Brad Wham"
+  job_title: "Assistant Professor"
+  company: "Civil and Environmental Engineering, UNR"
+  interests: ["Hazard resistant lifeline systems", "seismic design codes and standards"]
+  photo: ""
+  link: ""
+
+- name: "Randy Williams"
+  job_title: "Geologist"
+  company: "U.S. Bureau of Reclamation"
+  interests: ["Paleoseismology", "earthquake hazards", "dam safety", "fault fluid interactions", "statistical seismology"]
+  photo: ""
+  link: ""
+
+- name: "Maia Zhang"
+  job_title: "Graduate Student"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Big data seismology", "earthquake dynamics and clustering"]
+  photo: ""
+  link: ""
