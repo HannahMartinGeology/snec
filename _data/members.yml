@@ -323,12 +323,12 @@
   job_title: "Geologist"
   company: "U.S. Bureau of Reclamation"
   interests: ["Paleoseismology", "earthquake hazards", "dam safety", "fault fluid interactions", "statistical seismology"]
-  photo: ""
+  photo: "randy-williams.jpg"
   link: ""
 
 - name: "Maia Zhang"
   job_title: "Graduate Student"
   company: "Nevada Seismological Laboratory"
   interests: ["Big data seismology", "earthquake dynamics and clustering"]
-  photo: ""
+  photo: "maia-zhang.jpg"
   link: ""
