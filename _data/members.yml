@@ -1,0 +1,18 @@
+# Member organizations, by group. Leave url blank ("") if there is no website.
+- group: Universities and research institutions
+  members:
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+- group: Public agencies
+  members:
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+- group: Utilities and infrastructure
+  members:
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+- group: Community and tribal partners
+  members:
+    - { name: "[Organization name]", location: "[City, state]", url: "" }
+    - { name: "[Organization name]", location: "[City, state]", url: "" }

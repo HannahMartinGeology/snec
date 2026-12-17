@@ -1,0 +1,30 @@
+---
+layout: page
+title: Be prepared
+permalink: /prepare/
+intro: A few steps taken now make the biggest difference when the ground shakes.
+---
+<section class="split">
+  <h2>When you feel shaking</h2>
+  <div class="prose">
+    <p class="lede">Drop, cover and hold on.</p>
+    <p>Drop to your hands and knees. Cover your head and neck, under a sturdy table if one is close. Hold on until the shaking stops. If you use a wheelchair or walker, lock the wheels, bend over and protect your head and neck.</p>
+    <p>If you are outside, move to open ground away from buildings and power lines. If you are driving, pull over clear of bridges and steep slopes, and stay in the vehicle.</p>
+  </div>
+</section>
+<section class="split">
+  <h2>Before the next one</h2>
+  <div class="prose"><ul>
+    <li>Strap water heaters, bookcases and televisions to the wall.</li>
+    <li>Store water, food, medicine and a radio. In the mountains, plan for roads to be closed for days and for winter weather.</li>
+    <li>Learn how to shut off your gas, and do so only if you smell or hear a leak.</li>
+    <li>Agree on a meeting place and an out-of-area contact.</li>
+  </ul></div>
+</section>
+<section class="split">
+  <h2>Trusted sources</h2>
+  <ul class="rows rows-links">
+    {% for r in site.data.resources %}<li><strong><a href="{{ r.url }}">{{ r.name }}</a></strong><span>{{ r.text }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

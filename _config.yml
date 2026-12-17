@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+# SITE SETTINGS. Start here. Everything on this page can be edited
+# directly on github.com (open the file, click the pencil icon).
+# ---------------------------------------------------------------
+
+name: Sierra Nevada Earthquake Consortium
+short_name: SNEC
+description: >-
+  Researchers, public agencies, utilities and communities working together
+  to understand and reduce earthquake risk in the Sierra Nevada.
+
+# Contact details shown on the Contact page and in the footer.
+email: contact@example.org
+address: "[Mailing address]"
+
+# While draft is true, every page shows a "draft" notice and asks search
+# engines not to list the site. Change to false when you are ready to launch.
+draft: true
+
+# The recent earthquakes panel on the home page. Data comes live from the USGS.
+earthquakes:
+  days: 30
+  min_magnitude: 2.5
+  list_length: 8
+  # Map area, in degrees
+  south: 35.2
+  north: 40.4
+  west: -121.2
+  east: -117.0
+  # Earthquakes west of this line are left out, so that San Andreas Fault
+  # activity does not crowd the panel. It runs from the top edge of the map
+  # (longitude at north) to the bottom edge (longitude at south).
+  west_limit_at_north: -121.8
+  west_limit_at_south: -119.4
+
+# ---------------------------------------------------------------
+# Technical settings. You should not need to change these.
+# ---------------------------------------------------------------
+timezone: America/Los_Angeles
+permalink: /news/:title/
+markdown: kramdown
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+exclude: [README.md, HANDOVER.md, LICENSE, docs]

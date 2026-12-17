@@ -1,0 +1,34 @@
+# Programs. The name and summary appear on the home page; everything appears on "Our work".
+- id: research
+  name: Hazard research
+  summary: Mapping active faults, dating past earthquakes and estimating how strongly the ground will shake.
+  description: >-
+    Members share field sites, data and results so that studies on either side
+    of the range build on one another. Priorities are set together with the
+    agencies and utilities that use the findings.
+  lead: "[Program lead, organization]"
+  activities:
+    - "[Current project or working group]"
+    - "[Current project or working group]"
+- id: data
+  name: Monitoring and shared data
+  summary: Helping members find, combine and use seismic, geodetic and geologic data from across the region.
+  description: >-
+    Earthquake data for the Sierra Nevada is held by several networks in two
+    states. This program points members to the right source and
+    encourages common formats, so that data is ready to use after an earthquake.
+  lead: "[Program lead, organization]"
+  activities:
+    - "[Current project or working group]"
+    - "[Current project or working group]"
+- id: preparedness
+  name: Preparedness and response
+  summary: Working with emergency managers, utilities and schools to plan for the next damaging earthquake.
+  description: >-
+    Mountain communities can be cut off when a single road or power line fails.
+    This program turns research into planning scenarios, exercises and
+    plain-language guidance for the people who live and work here.
+  lead: "[Program lead, organization]"
+  activities:
+    - "[Current project or working group]"
+    - "[Current project or working group]"

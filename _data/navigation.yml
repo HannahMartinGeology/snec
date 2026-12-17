@@ -1,0 +1,7 @@
+# The menu at the top of every page, in order.
+- { title: About, url: /about/ }
+- { title: Our work, url: /work/ }
+- { title: Members, url: /members/ }
+- { title: News and events, url: /news/ }
+- { title: Be prepared, url: /prepare/ }
+- { title: Contact, url: /contact/ }

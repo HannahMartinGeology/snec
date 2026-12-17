@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{% assign h = site.data.home %}{% assign q = site.earthquakes %}
+<section class="hero">
+  <div class="wrap">
+    <h1>{{ h.headline }}</h1>
+    <div>
+      <p class="lede">{{ h.intro }}</p>
+      <p class="actions"><a class="button" href="{{ h.primary_button.url | relative_url }}">{{ h.primary_button.text }}</a>
+      <a class="button button-quiet" href="{{ h.secondary_button.url | relative_url }}">{{ h.secondary_button.text }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="ground" aria-labelledby="quakes-h">
+  <div class="wrap">
+    <div class="quakes" id="quakes" data-days="{{ q.days }}" data-min="{{ q.min_magnitude }}" data-list="{{ q.list_length }}" data-south="{{ q.south }}" data-north="{{ q.north }}" data-west="{{ q.west }}" data-east="{{ q.east }}" data-wn="{{ q.west_limit_at_north }}" data-ws="{{ q.west_limit_at_south }}">
+      <div class="quakes-text">
+        <h2 id="quakes-h">Recent earthquakes in the region</h2>
+        <p class="quakes-summary" role="status">Loading the latest data from the U.S. Geological Survey.</p>
+        <ol class="quake-list"></ol>
+        <p class="quakes-source">Magnitude {{ q.min_magnitude }} and above, last {{ q.days }} days. Data: <a href="https://earthquake.usgs.gov/earthquakes/map/">U.S. Geological Survey</a>. Recent entries may be revised.</p>
+      </div>
+      <div class="quake-map"></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap band">
+  <div class="split">
+    <div><h2>{{ h.work_heading }}</h2><p class="lede">{{ h.work_intro }}</p></div>
+    <ul class="program-list">
+      {% for p in site.data.programs %}<li><h3><a href="{{ '/work/' | relative_url }}#{{ p.id }}">{{ p.name }}</a></h3><p>{{ p.summary }}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band-granite">
+  <div class="wrap two-up">
+    <div><h2>News</h2>{% include news.html limit=3 %}</div>
+    <div><h2>Upcoming events</h2>{% include events.html %}</div>
+  </div>
+</section>
+
+<section class="wrap band join">
+  <div><h2>{{ h.join_heading }}</h2><p class="lede">{{ h.join_text }}</p></div>
+  <p class="actions"><a class="button" href="{{ '/members/' | relative_url }}#join">{{ h.secondary_button.text }}</a></p>
+</section>

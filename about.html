@@ -1,0 +1,44 @@
+---
+layout: page
+title: About the consortium
+permalink: /about/
+intro: We exist so that what scientists learn about Sierra Nevada earthquakes reaches the people who have to plan for them.
+---
+<section class="split">
+  <h2>Our mission</h2>
+  <div class="prose">
+    <p>The consortium connects the institutions that study earthquakes in and around the Sierra Nevada with those that build, operate and protect its communities. Members agree on research priorities, share data and plan together for damaging earthquakes.</p>
+    <p>[Add a short history here: when the consortium was formed, by whom, and why.]</p>
+  </div>
+</section>
+
+<section class="split">
+  <div>
+    <h2>Why this region</h2>
+    <p>Large earthquakes along and east of the range are part of its recorded history.</p>
+  </div>
+  <div>
+    <table class="data-table">
+      <caption>Selected earthquakes along and east of the Sierra Nevada</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">Earthquake</th><th scope="col" class="num">Magnitude</th></tr></thead>
+      <tbody>
+      {% for e in site.data.past_earthquakes %}<tr><td>{{ e.year }}</td><td><a href="https://earthquake.usgs.gov/earthquakes/eventpage/{{ e.id }}">{{ e.name }}</a></td><td class="num">{{ e.magnitude }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="small">Source: USGS ANSS Comprehensive Earthquake Catalog. Magnitudes for earthquakes before modern instruments are estimates.</p>
+  </div>
+</section>
+
+<section class="split" id="leadership">
+  <h2>Leadership</h2>
+  <ul class="rows">
+    {% for p in site.data.people %}<li><strong>{{ p.name }}</strong><span>{{ p.role }}</span><span>{{ p.organization }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="split">
+  <h2>Funding</h2>
+  <div class="prose"><p>[Name funders and grant numbers here, with any acknowledgment wording they require.]</p></div>
+</section>

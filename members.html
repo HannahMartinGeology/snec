@@ -1,0 +1,22 @@
+---
+layout: page
+title: Members
+permalink: /members/
+intro: The consortium is made up of organizations that study, plan for or respond to earthquakes in the Sierra Nevada.
+---
+{% for g in site.data.members %}<section class="split">
+  <h2>{{ g.group }}</h2>
+  <ul class="rows">
+    {% for m in g.members %}<li><strong>{% if m.url and m.url != "" %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</strong><span>{{ m.location }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<section class="split" id="join">
+  <h2>Join the consortium</h2>
+  <div class="prose">
+    <p>{{ site.data.home.join_text }}</p>
+    <p>To ask about joining, email us with your organization's name, where you work and what you hope to contribute. [Add membership terms, dues and review dates here.]</p>
+    <p><a class="button" href="mailto:{{ site.email }}?subject=Joining%20the%20consortium">Email us about joining</a></p>
+  </div>
+</section>

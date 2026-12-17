@@ -1,0 +1,50 @@
+# Sierra Nevada Earthquake Consortium website
+
+A website template for GitHub Pages. GitHub builds and hosts it, so there is nothing to install and no server to run. All editing can be done in a web browser on github.com.
+
+**Passing this site to someone else?** See [HANDOVER.md](HANDOVER.md).
+
+## Put it online
+
+1. On GitHub, create a new **public** repository, for example `snec`. (GitHub's free plan only hosts websites from public repositories.)
+2. Open the new repository, choose **uploading an existing file**, and drag in everything *inside* this folder, including the folders that start with an underscore. Click **Commit changes**.
+3. Go to **Settings**, then **Pages**. Set **Source** to **Deploy from a branch**, choose the `main` branch and the `/ (root)` folder, and click **Save**.
+4. The site's address appears on the same page after a few minutes.
+
+## Change the content
+
+Open a file on github.com, click the pencil icon, edit, and click **Commit changes**. The site usually updates within a few minutes.
+
+| To change | Edit |
+|---|---|
+| Name, email, address, draft notice, earthquake panel | `_config.yml` |
+| Home page text | `_data/home.yml` |
+| Programs | `_data/programs.yml` |
+| Member organizations | `_data/members.yml` |
+| Leadership | `_data/people.yml` |
+| Events | `_data/events.yml` |
+| Links on "Be prepared" | `_data/resources.yml` |
+| Earthquake table on "About" | `_data/past_earthquakes.yml` |
+| Menu | `_data/navigation.yml` |
+| News | Add a file to `_posts` (copy the example) |
+| Other page text | `about.html`, `prepare.html`, `contact.html` and so on |
+| Colors | The list at the top of `assets/css/style.css` |
+| Logo | `_includes/mark.svg` and `assets/images/favicon.svg` |
+| Picture shown when the site is shared | `assets/images/social-card.png` (1200 by 630 pixels) |
+
+In `.yml` files, keep the spacing at the start of each line, and keep quotation marks around text that contains a colon or starts with a bracket. If the site stops updating after an edit, look at the **Actions** tab for the error, then fix or undo the last change.
+
+## Before launch
+
+- [ ] Replace all text in `[brackets]`. Look through the files in `_data`, then `_config.yml`, `about.html`, `members.html` and `_posts`.
+- [ ] Replace `contact@example.org` in `_config.yml`.
+- [ ] Have the consortium review the mission, programs and membership wording. It was written as a starting point, not taken from an official source.
+- [ ] Delete the example news item in `_posts`.
+- [ ] Set `draft: false` in `_config.yml`. This removes the draft notice and lets search engines list the site.
+
+## What it relies on
+
+- Earthquake data comes live from the [USGS earthquake catalog](https://earthquake.usgs.gov/fdsnws/event/1/), which needs no account or key. If it is unavailable, visitors see a message and a link to the USGS map.
+- There are no analytics, cookies or other outside services. The Archivo font is included, under the license in `assets/fonts`.
+
+The code is under the [MIT license](LICENSE).

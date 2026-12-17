@@ -1,0 +1,5 @@
+# Leadership, shown on the About page.
+- { name: "[Name]", role: Chair, organization: "[Organization]" }
+- { name: "[Name]", role: Vice chair, organization: "[Organization]" }
+- { name: "[Name]", role: Science lead, organization: "[Organization]" }
+- { name: "[Name]", role: Outreach lead, organization: "[Organization]" }

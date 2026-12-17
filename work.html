@@ -1,0 +1,17 @@
+---
+layout: page
+title: Our work
+permalink: /work/
+intro: Three programs cover the path from studying a fault to being ready for the earthquake it produces.
+---
+{% for p in site.data.programs %}<section class="split" id="{{ p.id }}">
+  <h2>{{ p.name }}</h2>
+  <div class="prose">
+    <p class="lede">{{ p.summary }}</p>
+    <p>{{ p.description }}</p>
+    <h3>Current activities</h3>
+    <ul>{% for a in p.activities %}<li>{{ a }}</li>{% endfor %}</ul>
+    <p>Lead: {{ p.lead }}</p>
+  </div>
+</section>
+{% endfor %}

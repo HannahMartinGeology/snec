@@ -1,0 +1,10 @@
+# Events, in the order you want them shown. Delete an event once it has passed.
+# If the list is empty, the site says that no events are scheduled.
+- name: "[Annual meeting]"
+  date: "[Date]"
+  location: "[Venue, city]"
+  url: ""
+- name: "[Workshop or field trip]"
+  date: "[Date]"
+  location: "[Venue, city]"
+  url: ""

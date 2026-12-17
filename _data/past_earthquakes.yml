@@ -1,0 +1,9 @@
+# Notable earthquakes, shown on the About page.
+# Dates and magnitudes are from the USGS ANSS Comprehensive Earthquake Catalog (dates in UTC).
+- { year: 2021, name: "Antelope Valley, California", magnitude: "6.0", id: nc73584926 }
+- { year: 2020, name: "Monte Cristo Range, Nevada", magnitude: "6.5", id: nn00725272 }
+- { year: 2019, name: "Ridgecrest, California", magnitude: "7.1", id: ci38457511 }
+- { year: 1986, name: "Chalfant Valley, California", magnitude: "6.4", id: nc10085763 }
+- { year: 1980, name: "Mammoth Lakes area, California", magnitude: "6.2", id: nc1053177 }
+- { year: 1954, name: "Fairview Peak, Nevada", magnitude: "7.1", id: nn19541216110700000 }
+- { year: 1872, name: "Owens Valley, California", magnitude: "7.4", id: ushis161 }

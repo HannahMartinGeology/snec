@@ -1,0 +1,22 @@
+# Links on the "Be prepared" page.
+- name: USGS latest earthquakes
+  url: https://earthquake.usgs.gov/earthquakes/map/
+  text: Live map and details of recent earthquakes worldwide.
+- name: Did You Feel It?
+  url: https://earthquake.usgs.gov/data/dyfi/
+  text: Report shaking you felt. Reports help scientists map its effects.
+- name: MyShake
+  url: https://myshake.berkeley.edu/
+  text: Free phone app that delivers earthquake early warnings.
+- name: Nevada Seismological Laboratory
+  url: https://www.unr.edu/nevada-seismological-laboratory
+  text: Earthquake monitoring for Nevada and the eastern Sierra.
+- name: California Geological Survey
+  url: https://www.conservation.ca.gov/cgs
+  text: Fault maps and seismic hazard zones for California.
+- name: Great ShakeOut
+  url: https://www.shakeout.org/
+  text: Annual earthquake drill for homes, schools and workplaces.
+- name: Ready.gov earthquakes
+  url: https://www.ready.gov/earthquakes
+  text: Federal guidance on what to do before, during and after.

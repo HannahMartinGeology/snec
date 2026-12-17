@@ -1,0 +1,17 @@
+# Text on the home page.
+headline: Earthquake science for the Sierra Nevada
+intro: >-
+  We bring researchers, public agencies, utilities and communities together
+  to understand earthquake hazard along the range and reduce the risk it poses.
+primary_button: { text: See our work, url: /work/ }
+secondary_button: { text: Join the consortium, url: /members/#join }
+
+work_heading: What the consortium does
+work_intro: >-
+  Faults cross county and state lines. So do the roads, power lines and
+  water systems built over them. Our work connects the people responsible for each.
+
+join_heading: Work with us
+join_text: >-
+  Membership is open to organizations with a stake in earthquake safety
+  in the Sierra Nevada, from university labs to water districts.
