@@ -266,14 +266,14 @@
   job_title: "Network Manager"
   company: "Nevada Seismological Laboratory"
   interests: ["Seismology", "seismic hazard"]
-  photo: ""
+  photo: "bill-savran.jpg"
   link: ""
 
 - name: "Prof. Elnaz Seylabi"
   job_title: "Assistant Professor"
   company: "Civil and Environmental Engineering, UNR"
   interests: ["Engineering seismology", "engineering mechanics", "uncertainty quantification"]
-  photo: ""
+  photo: "elnaz-seylabi.jpg"
   link: ""
 
 - name: "Ken Smith"
