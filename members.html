@@ -2,21 +2,24 @@
 layout: page
 title: Members
 permalink: /members/
-intro: The consortium is made up of organizations that study, plan for or respond to earthquakes in the Sierra Nevada.
+intro: Meet the people who make up the Sierra Nevada Earthquake Consortium.
 ---
-{% for g in site.data.members %}<section class="split">
-  <h2>{{ g.group }}</h2>
-  <ul class="rows">
-    {% for m in g.members %}<li><strong>{% if m.url and m.url != "" %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</strong><span>{{ m.location }}</span></li>
+<section>
+  <ul class="people">
+    {% for m in site.data.members %}<li>
+      {% if m.photo and m.photo != "" %}<img src="{{ '/assets/images/members/' | append: m.photo | relative_url }}" alt="{{ m.name | escape }}" width="400" height="400" loading="lazy">{% else %}<img src="{{ '/assets/images/members/placeholder.svg' | relative_url }}" alt="" width="400" height="400">{% endif %}
+      <h2>{% if m.link and m.link != "" %}<a href="{{ m.link }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h2>
+      <p class="person-role">{{ m.job_title }}<br>{{ m.company }}</p>
+      {% if m.interests and m.interests.size > 0 %}<p class="person-interests"><strong>Key interests</strong><br>{{ m.interests | join: ", " }}</p>{% endif %}
+    </li>
     {% endfor %}
   </ul>
 </section>
-{% endfor %}
 <section class="split" id="join">
   <h2>Join the consortium</h2>
   <div class="prose">
     <p>{{ site.data.home.join_text }}</p>
-    <p>To ask about joining, email us with your organization's name, where you work and what you hope to contribute. [Add membership terms, dues and review dates here.]</p>
+    <p>To ask about joining, email us with your name, job title, company or institution, and key interests.</p>
     <p><a class="button" href="mailto:{{ site.email }}?subject=Joining%20the%20consortium">Email us about joining</a></p>
   </div>
 </section>

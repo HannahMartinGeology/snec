@@ -20,7 +20,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Name, email, address, draft notice, earthquake panel | `_config.yml` |
 | Home page text | `_data/home.yml` |
 | Programs | `_data/programs.yml` |
-| Member organizations | `_data/members.yml` |
+| Member profiles | `_data/members.yml` |
 | Resources list on "About" | `_data/entities.yml` |
 | Leadership | `_data/people.yml` |
 | Events | `_data/events.yml` |
@@ -32,6 +32,8 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Colors | The list at the top of `assets/css/style.css` |
 | Logo | `_includes/mark.svg` and `assets/images/favicon.svg` |
 | Picture shown when the site is shared | `assets/images/social-card.png` (1200 by 630 pixels) |
+
+To add a member photo, open `assets/images/members`, choose **Add file** then **Upload files**, and put the file name in that person's `photo` line in `_data/members.yml`. Get each person's permission first, because the site is public.
 
 In `.yml` files, keep the spacing at the start of each line, and keep quotation marks around text that contains a colon or starts with a bracket. If the site stops updating after an edit, look at the **Actions** tab for the error, then fix or undo the last change.
 

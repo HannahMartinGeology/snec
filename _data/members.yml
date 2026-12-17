@@ -1,18 +1,51 @@
-# Member organizations, by group. Leave url blank ("") if there is no website.
-- group: Universities and research institutions
-  members:
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-- group: Public agencies
-  members:
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-- group: Utilities and infrastructure
-  members:
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-- group: Community and tribal partners
-  members:
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
-    - { name: "[Organization name]", location: "[City, state]", url: "" }
+# People shown on the Members page, in this order.
+#
+# To add someone, copy one block (from "- name" to "link"), paste it below, and fill it in.
+#
+# photo      File name of a picture uploaded to assets/images/members, such as jane-doe.jpg.
+#            Square pictures of about 600 by 600 pixels work best.
+#            Leave it blank ("") to show a gray-blue outline instead.
+# interests  A list in square brackets, separated by commas. Keep the quotation marks.
+# link       Optional web page for the person. Leave it blank ("") for none.
+
+- name: "[Member name]"
+  job_title: "[Job title]"
+  company: "[Company or institution]"
+  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+  photo: ""
+  link: ""
+
+- name: "[Member name]"
+  job_title: "[Job title]"
+  company: "[Company or institution]"
+  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+  photo: ""
+  link: ""
+
+- name: "[Member name]"
+  job_title: "[Job title]"
+  company: "[Company or institution]"
+  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+  photo: ""
+  link: ""
+
+- name: "[Member name]"
+  job_title: "[Job title]"
+  company: "[Company or institution]"
+  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+  photo: ""
+  link: ""
+
+- name: "[Member name]"
+  job_title: "[Job title]"
+  company: "[Company or institution]"
+  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+  photo: ""
+  link: ""
+
+- name: "[Member name]"
+  job_title: "[Job title]"
+  company: "[Company or institution]"
+  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+  photo: ""
+  link: ""
