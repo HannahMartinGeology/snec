@@ -224,21 +224,21 @@
   job_title: "Teaching Assistant Professor"
   company: "Department of Geological Sciences and Engineering, UNR"
   interests: []
-  photo: ""
+  photo: "saeedeh-naziri.jpg"
   link: ""
 
 - name: "Annie Patton"
   job_title: "Graduate Student"
   company: "Nevada Seismological Laboratory"
   interests: ["Source properties of small earthquakes", "rupture directivity", "moment magnitude"]
-  photo: ""
+  photo: "annie-patton.jpg"
   link: ""
 
 - name: "Prof. Floriana Petrone"
   job_title: "Assistant Professor"
   company: "Civil and Environmental Engineering, UNR"
   interests: ["Stochastic safety assessments", "reinforced concrete modelling", "structural damage"]
-  photo: ""
+  photo: "floriana-petrone.jpg"
   link: ""
 
 - name: "Prof. Renmin Pretell"
