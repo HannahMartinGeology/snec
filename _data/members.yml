@@ -287,14 +287,15 @@
   job_title: "Research Geologist"
   company: "Earthquake Science Center, USGS"
   interests: ["Geomorphology", "active tectonics", "structural geology"]
-  photo: ""
+  photo: "charles-trexler.jpg"
+  photo_keep: top
   link: ""
 
 - name: "Prof. Daniel Trugman"
   job_title: "Associate Professor"
   company: "Nevada Seismological Laboratory"
   interests: ["Earthquake seismology"]
-  photo: ""
+  photo: "daniel-trugman.jpg"
   link: ""
 
 - name: "Nicole Wagoner"
