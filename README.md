@@ -21,6 +21,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Home page text | `_data/home.yml` |
 | Programs | `_data/programs.yml` |
 | Member profiles | `_data/members.yml` |
+| Special groups | `_data/groups.yml` |
 | Resources list on "About" | `_data/entities.yml` |
 | Leadership | `_data/people.yml` |
 | Upcoming events | `_data/events.yml` |

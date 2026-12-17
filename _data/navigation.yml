@@ -2,6 +2,7 @@
 - { title: About, url: /about/ }
 - { title: Our work, url: /work/ }
 - { title: Members, url: /members/ }
+- { title: Special groups, url: /groups/ }
 - { title: News and events, url: /news/ }
 - { title: Be prepared, url: /prepare/ }
 - { title: Contact, url: /contact/ }

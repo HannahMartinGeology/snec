@@ -1,0 +1,21 @@
+---
+layout: page
+title: Special groups
+permalink: /groups/
+intro: Groups of SNEC members who focus on a particular topic.
+---
+{% for g in site.data.groups %}{% assign c = site.data.members | where: "name", g.chair | first %}<section class="split">
+  <h2>{{ g.name }}</h2>
+  <div>
+    <p>{{ g.description }}</p>
+    {% if g.chair and g.chair != "" %}<div class="group-chair">
+      {% if c.photo and c.photo != "" %}<img src="{{ '/assets/images/members/' | append: c.photo | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ c.name | escape }}" width="400" height="400"{% if c.photo_keep %} style="object-position: {{ c.photo_keep }}"{% endif %}>{% else %}<img src="{{ '/assets/images/members/placeholder.svg' | relative_url }}" alt="" width="400" height="400">{% endif %}
+      <div>
+        <p class="small">Chair</p>
+        <h3>{{ g.chair }}</h3>
+        {% if c %}<p>{{ c.job_title }}<br>{{ c.company }}</p>{% endif %}
+      </div>
+    </div>{% endif %}
+  </div>
+</section>
+{% endfor %}

@@ -40,12 +40,13 @@ a:hover { text-decoration-thickness: 2px; }
 /* Header: a blue banner across the page */
 .site-header { background: var(--ink); }
 .site-header :focus-visible { outline-color: #fff; }
-.site-header .wrap { display: flex; padding-block: .75rem; align-items: center; justify-content: space-between; gap: 1rem 2rem; min-height: 5rem; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: 1rem; color: #fff; text-decoration: none; font-weight: 640; font-stretch: 108%; line-height: 1.12; font-size: 1.62rem; letter-spacing: -.01em; flex: 1 1 0; min-width: 0; }
-.brand span { text-wrap: balance; }
+.site-header .wrap { padding-top: .75rem; }
+.brand { display: flex; align-items: center; gap: 1rem; padding-bottom: .75rem; color: #fff; text-decoration: none; font-weight: 640; font-stretch: 108%; line-height: 1.12; font-size: clamp(1.5rem, calc((100vw - 20rem) / 19.5), 2.95rem); letter-spacing: -.01em; }
+.brand span { text-wrap: balance; min-width: 0; }
 .logo { display: block; height: 4.75rem; width: auto; flex: none; }
-.site-header nav ul { display: flex; gap: .25rem 1.6rem; }
-.site-header nav a { color: #fff; text-decoration: none; padding: .5rem 0; display: block; border-bottom: 2px solid transparent; }
+.site-header nav { border-top: 1px solid rgb(255 255 255 / .3); }
+.site-header nav ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; }
+.site-header nav a { color: #fff; text-decoration: none; padding: .7rem 0; display: block; border-bottom: 2px solid transparent; }
 .site-header nav a:hover, .site-header nav a[aria-current] { border-color: #fff; }
 
 /* Home: introduction */
@@ -90,6 +91,11 @@ a:hover { text-decoration-thickness: 2px; }
 .loaded .data-table td:first-child { white-space: nowrap; }
 .loaded .data-table tbody tr:hover td { background: var(--granite); }
 .past-quakes .small { margin-top: 1rem; }
+
+/* Special groups */
+.group-chair { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1.5rem; }
+.group-chair img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--granite); }
+.group-chair h3 { font-size: 1.125rem; }
 
 /* Shared sections */
 .band { padding-block: clamp(3.5rem, 7vw, 6rem); }
@@ -166,13 +172,6 @@ a:hover { text-decoration-thickness: 2px; }
 .footer-note { grid-column: 1 / -1; font-size: .9375rem; border-top: 1px solid #24406a; padding-top: 1.5rem; }
 
 /* Narrower screens: the menu becomes a bar across the page, under the name */
-@media (max-width: 78rem) {
-  .site-header .wrap { padding-bottom: 0; }
-  .brand { flex: 1 0 100%; font-size: clamp(1.5rem, calc((100vw - 20rem) / 19.5), 2.6rem); }
-  .site-header nav { width: 100%; border-top: 1px solid rgb(255 255 255 / .3); }
-  .site-header nav ul { flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; }
-  .site-header nav a { padding-block: .7rem; }
-}
 @media (max-width: 40rem) {
   .logo { height: 3.25rem; }
   .brand { font-size: clamp(1.05rem, 4.6vw, 1.5rem); gap: .8rem; }
