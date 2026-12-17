@@ -302,21 +302,21 @@
   job_title: "Graduate Student"
   company: "Department of Geological Sciences and Engineering, UNR"
   interests: ["Geothermal energy", "subsurface characterization", "geochemistry"]
-  photo: ""
+  photo: "nicole-wagoner.jpg"
   link: ""
 
 - name: "Prof. Steve Wesnousky"
   job_title: "Professor"
   company: "Nevada Seismological Laboratory"
   interests: ["Seismic hazard", "neotectonics and earthquake geology in western Nevada-Walker Lane"]
-  photo: ""
+  photo: "steve-wesnousky.jpg"
   link: ""
 
 - name: "Prof. Brad Wham"
   job_title: "Assistant Professor"
   company: "Civil and Environmental Engineering, UNR"
   interests: ["Hazard resistant lifeline systems", "seismic design codes and standards"]
-  photo: ""
+  photo: "brad-wham.jpg"
   link: ""
 
 - name: "Randy Williams"
