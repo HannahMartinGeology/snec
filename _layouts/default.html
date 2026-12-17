@@ -11,7 +11,7 @@
 <meta property="og:description" content="{{ desc }}">
 <meta property="og:image" content="{{ '/assets/images/social-card.png' | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}?v=2" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
@@ -20,7 +20,7 @@
 {% if site.draft %}<p class="draft-notice">Draft site. Text in [brackets] still needs to be filled in.</p>{% endif %}
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{{ '/' | relative_url }}">{% include mark.svg %}<span>{{ site.name }}</span></a>
+    <a class="brand" href="{{ '/' | relative_url }}"><img class="logo" src="{{ '/assets/images/logo.svg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="SNEC logo" width="150" height="56"><span>{{ site.name }}</span></a>
     <nav aria-label="Main">
       <ul>
         {% for item in site.data.navigation %}<li><a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>

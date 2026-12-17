@@ -40,8 +40,8 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Header */
 .site-header .wrap { display: flex; padding-block: .75rem; align-items: center; justify-content: space-between; gap: 1rem 2rem; min-height: 5rem; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-weight: 640; font-stretch: 108%; line-height: 1.2; max-width: 18.5rem; flex: 0 1 auto; min-width: 0; }
-.mark { width: 2.75rem; flex: none; color: var(--lake); }
+.brand { display: flex; align-items: center; gap: 1rem; color: var(--ink); text-decoration: none; font-weight: 640; font-stretch: 108%; line-height: 1.2; max-width: 25rem; flex: 0 1 auto; min-width: 0; }
+.logo { display: block; height: 3.75rem; width: auto; flex: none; }
 .site-header nav ul { display: flex; gap: .25rem 1.6rem; }
 .site-header nav a { color: var(--text); text-decoration: none; padding: .5rem 0; display: block; border-bottom: 2px solid transparent; }
 .site-header nav a:hover, .site-header nav a[aria-current] { color: var(--lake); border-color: currentColor; }
@@ -147,7 +147,7 @@ a:hover { text-decoration-thickness: 2px; }
 .footer-note { grid-column: 1 / -1; font-size: .9375rem; border-top: 1px solid #24406a; padding-top: 1.5rem; }
 
 /* Narrower screens: the menu becomes a bar across the page, under the name */
-@media (max-width: 68rem) {
+@media (max-width: 74rem) {
   .site-header .wrap { padding-bottom: 0; }
   .brand { max-width: none; }
   .site-header nav { width: 100%; border-top: 1px solid var(--line); }
@@ -155,6 +155,7 @@ a:hover { text-decoration-thickness: 2px; }
   .site-header nav a { padding-block: .7rem; }
 }
 @media (max-width: 40rem) {
+  .logo { height: 3rem; }
   .site-header nav ul { justify-content: flex-start; padding-block: .3rem; }
   .site-header nav a { padding-block: .4rem; font-size: 1rem; }
 }
