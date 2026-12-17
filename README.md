@@ -30,7 +30,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | News | Add a file to `_posts` (copy the example) |
 | Other page text | `about.html`, `prepare.html`, `contact.html` and so on |
 | Colors | The list at the top of `assets/css/style.css` |
-| Logo | `assets/images/logo.svg` (top of every page) and `assets/images/favicon.svg` (browser tab) |
+| Logo | `assets/images/logo-white.svg` (top of every page; `logo.svg` is the blue version for other uses) and `assets/images/favicon.svg` (browser tab) |
 | Picture shown when the site is shared | `assets/images/social-card.png` (1200 by 630 pixels) |
 
 To add a member photo, open `assets/images/members`, choose **Add file** then **Upload files**, and put the file name in that person's `photo` line in `_data/members.yml`. Get each person's permission first, because the site is public.
