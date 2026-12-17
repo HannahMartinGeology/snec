@@ -41,7 +41,8 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header { background: var(--ink); }
 .site-header :focus-visible { outline-color: #fff; }
 .site-header .wrap { display: flex; padding-block: .75rem; align-items: center; justify-content: space-between; gap: 1rem 2rem; min-height: 5rem; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: 1rem; color: #fff; text-decoration: none; font-weight: 640; font-stretch: 108%; line-height: 1.2; max-width: 28rem; flex: 0 1 auto; min-width: 0; }
+.brand { display: flex; align-items: center; gap: 1rem; color: #fff; text-decoration: none; font-weight: 640; font-stretch: 108%; line-height: 1.12; font-size: 1.62rem; letter-spacing: -.01em; flex: 1 1 0; min-width: 0; }
+.brand span { text-wrap: balance; }
 .logo { display: block; height: 4.75rem; width: auto; flex: none; }
 .site-header nav ul { display: flex; gap: .25rem 1.6rem; }
 .site-header nav a { color: #fff; text-decoration: none; padding: .5rem 0; display: block; border-bottom: 2px solid transparent; }
@@ -112,6 +113,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Inner pages */
 .page-head { padding-block: clamp(2.5rem, 5vw, 4.5rem); background: var(--granite); }
+.plain-title { font-size: clamp(2rem, 1.5rem + 1.8vw, 2.75rem); }
 .page-head .lede { margin-top: 1rem; max-width: 44rem; }
 .page-body { padding-bottom: clamp(3rem, 6vw, 5rem); }
 .page-body > section, .page-body > .two-up, .page-body > p { padding-block: clamp(2.25rem, 4.5vw, 3.75rem); }
@@ -166,13 +168,14 @@ a:hover { text-decoration-thickness: 2px; }
 /* Narrower screens: the menu becomes a bar across the page, under the name */
 @media (max-width: 78rem) {
   .site-header .wrap { padding-bottom: 0; }
-  .brand { max-width: none; }
+  .brand { flex: 1 0 100%; font-size: clamp(1.5rem, calc((100vw - 20rem) / 19.5), 2.6rem); }
   .site-header nav { width: 100%; border-top: 1px solid rgb(255 255 255 / .3); }
   .site-header nav ul { flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; }
   .site-header nav a { padding-block: .7rem; }
 }
 @media (max-width: 40rem) {
   .logo { height: 3.25rem; }
+  .brand { font-size: clamp(1.05rem, 4.6vw, 1.5rem); gap: .8rem; }
   .site-header nav ul { justify-content: flex-start; padding-block: .3rem; }
   .site-header nav a { padding-block: .4rem; font-size: 1rem; }
 }
