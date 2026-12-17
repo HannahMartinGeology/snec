@@ -82,21 +82,21 @@
   job_title: "Professor"
   company: "Nevada Bureau of Mines and Geology"
   interests: ["Structural geology", "tectonics", "geothermal"]
-  photo: ""
+  photo: "jim-faulds.jpg"
   link: ""
 
 - name: "Yair Franco"
   job_title: "Graduate Student"
   company: "Nevada Seismological Laboratory"
   interests: ["Ground motion modeling", "earthquake early warning"]
-  photo: ""
+  photo: "yair-franco.jpg"
   link: ""
 
 - name: "Ryan Goldsby"
   job_title: "Research Scientist, Geologic Mapping Program"
   company: "Nevada Bureau of Mines and Geology"
   interests: ["Geologic mapping", "structural geology", "thermochronology"]
-  photo: ""
+  photo: "ryan-goldsby.jpg"
   link: ""
 
 - name: "Prof. Bill Hammond"
