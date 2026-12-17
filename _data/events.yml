@@ -1,4 +1,4 @@
-# Events, in the order you want them shown. Delete an event once it has passed.
+# Events, in the order you want them shown. Once one has passed, move it to past_events.yml.
 # If the list is empty, the site says that no events are scheduled.
 - name: "[Annual meeting]"
   date: "[Date]"

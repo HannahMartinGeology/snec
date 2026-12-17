@@ -86,6 +86,7 @@ a:hover { text-decoration-thickness: 2px; }
 .program-list li:first-child { border-top: 0; padding-top: 0; }
 .program-list p { margin-top: .4rem; max-width: 38rem; }
 .two-up { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem clamp(2rem, 6vw, 6rem); }
+.two-up h2.second { margin-top: 2.5rem; }
 .entries { margin-top: 1.25rem; }
 .entries li { padding-block: 1.1rem; border-top: 1px solid var(--line); }
 .entry-date, .post-date { color: var(--muted); font-size: .9375rem; }

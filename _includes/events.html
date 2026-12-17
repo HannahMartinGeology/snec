@@ -1,9 +1,10 @@
-{% if site.data.events and site.data.events.size > 0 %}
+{% assign list = include.list %}{% if list and list.size > 0 %}
 <ul class="entries">
-  {% for e in site.data.events %}<li>
+  {% for e in list %}<li>
     <p class="entry-date">{{ e.date }}</p>
     <p class="entry-title">{% if e.url and e.url != "" %}<a href="{{ e.url }}">{{ e.name }}</a>{% else %}{{ e.name }}{% endif %}</p>
-    <p>{{ e.location }}</p>
+    {% if e.location and e.location != "" %}<p>{{ e.location }}</p>{% endif %}
+    {% if e.description and e.description != "" %}<p>{{ e.description }}</p>{% endif %}
   </li>{% endfor %}
 </ul>
-{% else %}<p>No events are scheduled right now. New dates will be posted here.</p>{% endif %}
+{% else %}<p class="entries">No events are scheduled right now. New dates will be posted here.</p>{% endif %}

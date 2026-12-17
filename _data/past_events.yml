@@ -1,0 +1,6 @@
+# Recent events, newest first. Move an event here from events.yml once it has passed.
+- name: "Meeting and coffee hour"
+  date: "March 23, 2026"
+  location: ""
+  description: "Members met over coffee, tea and bagels to work through logistics and plan the consortium's next steps."
+  url: ""

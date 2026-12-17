@@ -23,11 +23,12 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Member profiles | `_data/members.yml` |
 | Resources list on "About" | `_data/entities.yml` |
 | Leadership | `_data/people.yml` |
-| Events | `_data/events.yml` |
+| Upcoming events | `_data/events.yml` |
+| Recent events | `_data/past_events.yml` |
 | Links on "Be prepared" | `_data/resources.yml` |
 | Earthquake table on "About" | `_data/past_earthquakes.yml` |
 | Menu | `_data/navigation.yml` |
-| News | Add a file to `_posts` (copy the example) |
+| News | Add a file to `_posts`, named like `2027-02-15-spring-workshop.md`. Copy an existing one to start. |
 | Other page text | `about.html`, `prepare.html`, `contact.html` and so on |
 | Colors | The list at the top of `assets/css/style.css` |
 | Logo | `assets/images/logo-white.svg` (top of every page; `logo.svg` is the blue version for other uses) and `assets/images/favicon.svg` (browser tab) |
@@ -42,7 +43,6 @@ In `.yml` files, keep the spacing at the start of each line, and keep quotation 
 - [ ] Replace all text in `[brackets]`. Look through the files in `_data`, then `_config.yml`, `about.html`, `members.html` and `_posts`.
 - [ ] Replace `contact@example.org` in `_config.yml`.
 - [ ] Have the consortium review the mission, programs and membership wording. It was written as a starting point, not taken from an official source.
-- [ ] Delete the example news item in `_posts`.
 - [ ] Set `draft: false` in `_config.yml`. This lets search engines list the site.
 
 ## What it relies on

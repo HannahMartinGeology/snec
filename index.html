@@ -40,7 +40,8 @@ layout: default
 <section class="band band-granite">
   <div class="wrap two-up">
     <div><h2>News</h2>{% include news.html limit=3 %}</div>
-    <div><h2>Upcoming events</h2>{% include events.html %}</div>
+    <div><h2>Upcoming events</h2>{% include events.html list=site.data.events %}
+    {% if site.data.past_events.size > 0 %}<h2 class="second">Recent events</h2>{% include events.html list=site.data.past_events %}{% endif %}</div>
   </div>
 </section>
 
