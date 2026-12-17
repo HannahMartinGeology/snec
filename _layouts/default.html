@@ -44,6 +44,6 @@
     <p class="footer-note">This site does not issue earthquake alerts or warnings. In an emergency, call 911.</p>
   </div>
 </footer>
-{% if page.url == "/" %}<script src="{{ '/assets/js/earthquakes.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+{% if page.url == "/" or page.url == "/about/" %}<script src="{{ '/assets/js/earthquakes.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
 </body>
 </html>

@@ -26,7 +26,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Upcoming events | `_data/events.yml` |
 | Recent events | `_data/past_events.yml` |
 | Links on "Be prepared" | `_data/resources.yml` |
-| Earthquake table on "About" | `_data/past_earthquakes.yml` |
+| Earthquake map and table on "About" | `past_earthquakes` in `_config.yml` (smallest magnitude, first year). `_data/past_earthquakes.yml` is a short backup list, shown only if the USGS is unavailable. |
 | Menu | `_data/navigation.yml` |
 | News | Add a file to `_posts`, named like `2027-02-15-spring-workshop.md`. Copy an existing one to start. |
 | Other page text | `about.html`, `prepare.html`, `contact.html` and so on |

@@ -75,6 +75,21 @@ a:hover { text-decoration-thickness: 2px; }
 .map-quake { fill: var(--signal); fill-opacity: .35; stroke: var(--signal); stroke-width: 1.5; }
 .map-quake.on { fill-opacity: 1; stroke-width: 4; }
 
+.map-year { fill: #fff; stroke: #15355f; stroke-width: 4; paint-order: stroke; font-size: 15px; font-weight: 640; pointer-events: none; }
+
+/* About: large earthquakes */
+.region-intro { margin-top: .75rem; }
+.past-quakes { margin-top: 2rem; }
+.past-quakes:not(.loaded) .quake-map { display: none; }
+.past-quakes.loaded { display: grid; grid-template-columns: minmax(0, 29rem) minmax(0, 1fr); gap: 2rem clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.past-quakes .map-quake { fill-opacity: .4; }
+.past-quakes .map-quake.on { fill: #ffd34d; fill-opacity: 1; stroke: #fff; stroke-width: 3; }
+.loaded .table-scroll { max-height: 39rem; overflow-y: auto; border-bottom: 1px solid var(--line); padding-right: .75rem; }
+.loaded .table-scroll thead th { position: sticky; top: 0; background: #fff; }
+.loaded .data-table td:first-child { white-space: nowrap; }
+.loaded .data-table tbody tr:hover td { background: var(--granite); }
+.past-quakes .small { margin-top: 1rem; }
+
 /* Shared sections */
 .band { padding-block: clamp(3.5rem, 7vw, 6rem); }
 .band-granite { background: var(--granite); }
@@ -163,6 +178,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 @media (max-width: 56rem) {
   .hero .wrap, .quakes, .split, .two-up, .site-footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  .past-quakes.loaded { grid-template-columns: minmax(0, 1fr); }
   .quake-map { max-width: 29rem; }
 }
 @media (max-width: 34rem) {

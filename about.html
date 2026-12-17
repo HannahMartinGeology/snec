@@ -22,21 +22,24 @@ intro: Mission statement
   </div>
 </section>
 
-<section class="split">
-  <div>
-    <h2>Why this region</h2>
-    <p>Large earthquakes along and east of the range are part of its recorded history.</p>
-  </div>
-  <div>
-    <table class="data-table">
-      <caption>Selected earthquakes along and east of the Sierra Nevada</caption>
-      <thead><tr><th scope="col">Year</th><th scope="col">Earthquake</th><th scope="col" class="num">Magnitude</th></tr></thead>
-      <tbody>
-      {% for e in site.data.past_earthquakes %}<tr><td>{{ e.year }}</td><td><a href="https://earthquake.usgs.gov/earthquakes/eventpage/{{ e.id }}">{{ e.name }}</a></td><td class="num">{{ e.magnitude }}</td></tr>
-      {% endfor %}
-      </tbody>
-    </table>
-    <p class="small">Source: USGS ANSS Comprehensive Earthquake Catalog. Magnitudes for earthquakes before modern instruments are estimates.</p>
+{% assign q = site.earthquakes %}{% assign ph = site.past_earthquakes %}<section id="region">
+  <h2>Earthquake history</h2>
+  <p class="region-intro">Large earthquakes along and east of the range are part of its recorded history.</p>
+  <div class="past-quakes" id="past-quakes" data-min="{{ ph.min_magnitude }}" data-since="{{ ph.since }}" data-south="{{ q.south }}" data-north="{{ q.north }}" data-west="{{ q.west }}" data-east="{{ q.east }}" data-wn="{{ q.west_limit_at_north }}" data-ws="{{ q.west_limit_at_south }}">
+    <div class="quake-map"></div>
+    <div>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="past-caption">
+        <table class="data-table">
+          <caption id="past-caption" class="past-count">Selected earthquakes along and east of the Sierra Nevada</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Earthquake</th><th scope="col" class="num">Magnitude</th></tr></thead>
+          <tbody>
+          {% for e in site.data.past_earthquakes %}<tr><td>{{ e.year }}</td><td><a href="https://earthquake.usgs.gov/earthquakes/eventpage/{{ e.id }}">{{ e.name }}</a></td><td class="num">{{ e.magnitude }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Source: USGS ANSS Comprehensive Earthquake Catalog. Dates are in UTC. Magnitudes and locations for earthquakes before modern instruments are estimates, and early records are incomplete.</p>
+    </div>
   </div>
 </section>
 

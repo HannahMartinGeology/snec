@@ -33,6 +33,12 @@ earthquakes:
   west_limit_at_north: -121.8
   west_limit_at_south: -119.4
 
+# The map and table of large earthquakes on the About page. Also live from the
+# USGS, using the map area above.
+past_earthquakes:
+  min_magnitude: 5.5
+  since: 1850
+
 # ---------------------------------------------------------------
 # Technical settings. You should not need to change these.
 # ---------------------------------------------------------------
