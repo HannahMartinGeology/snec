@@ -16,6 +16,7 @@ intro: Groups of SNEC members who focus on a particular topic.
         {% if c %}<p>{{ c.job_title }}<br>{{ c.company }}</p>{% endif %}
       </div>
     </div>{% endif %}
+    {% if g.button_url %}<p class="group-button"><a class="button" href="{{ g.button_url | relative_url }}">{{ g.button_text }}</a></p>{% endif %}
   </div>
 </section>
 {% endfor %}

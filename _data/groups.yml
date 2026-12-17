@@ -1,8 +1,11 @@
 # Working groups. Copy a block to add another group.
 # chair must match a name in members.yml exactly; the photo and job come from there.
+# button_text and button_url are optional.
 - name: "Event Response Working Group"
   description: "The working group held its kickoff meeting on March 31, 2026, and elected Ben Mason as chair."
   chair: "Prof. Ben Mason"
+  button_text: "Read the plan"
+  button_url: /prepare/event-response-plan/
 - name: "Great ShakeOut / Outreach"
   description: "[Add a sentence on what this group does.]"
   chair: "[Chair name]"
