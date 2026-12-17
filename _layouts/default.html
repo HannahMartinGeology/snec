@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,8 +21,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{{ '/' | relative_url }}">{% include mark.svg %}<span>{{ site.name }}</span></a>
-    <button class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav id="menu" aria-label="Main">
+    <nav aria-label="Main">
       <ul>
         {% for item in site.data.navigation %}<li><a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
         {% endfor %}
@@ -46,7 +45,6 @@
     <p class="footer-note">This site does not issue earthquake alerts or warnings. In an emergency, call 911.</p>
   </div>
 </footer>
-<script src="{{ '/assets/js/menu.js' | relative_url }}" defer></script>
-{% if page.url == "/" %}<script src="{{ '/assets/js/earthquakes.js' | relative_url }}" defer></script>{% endif %}
+{% if page.url == "/" %}<script src="{{ '/assets/js/earthquakes.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
 </body>
 </html>
