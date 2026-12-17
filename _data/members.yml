@@ -3,7 +3,8 @@
 # To add someone, copy one block (from "- name" to "link"), paste it at the end, and fill it in.
 #
 # photo      File name of a picture uploaded to assets/images/members, such as jane-doe.jpg.
-#            The whole picture is shown, never cropped. Square ones fill the space best.
+#            Square pictures show in full. Others are trimmed to a square around the middle.
+#            To keep one side instead, add a line such as: photo_keep: left (or right, top, bottom)
 #            Leave it blank ("") to show a gray-blue outline instead.
 # interests  A list in square brackets, separated by commas. Keep the quotation marks.
 # link       Optional web page for the person. Leave it blank ("") for none.
@@ -111,6 +112,7 @@
   company: "Nevada Bureau of Mines and Geology"
   interests: ["Geologic mapping", "igneous geology", "geochronology"]
   photo: "christopher-henry.jpg"
+  photo_keep: left
   link: ""
 
 - name: "Yu Jiang"
