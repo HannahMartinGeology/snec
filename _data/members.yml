@@ -159,21 +159,21 @@
   job_title: "Laboratory Coordinator"
   company: "CTEMPs"
   interests: ["Gravity", "magnetics", "DAS"]
-  photo: ""
+  photo: "chris-kratt.jpg"
   link: ""
 
 - name: "Prof. Corné Kreemer"
   job_title: "Research Professor"
   company: "Nevada Bureau of Mines and Geology"
   interests: ["GPS time-series analysis", "seismic hazard", "earthquake statistics"]
-  photo: ""
+  photo: "corne-kreemer.jpg"
   link: ""
 
 - name: "Prof. John Louie"
   job_title: "Professor Emeritus"
   company: "Nevada Seismological Laboratory, Terēan"
   interests: ["Seismic imaging", "velocity models", "ground motion predictions"]
-  photo: ""
+  photo: "john-louie.jpg"
   link: ""
 
 - name: "Dana Marino"
