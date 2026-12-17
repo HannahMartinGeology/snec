@@ -1,4 +1,4 @@
-# Leadership, shown on the About page.
+# Executive committee, shown on the About page.
 - { name: "[Name]", role: Chair, organization: "[Organization]" }
 - { name: "[Name]", role: Vice chair, organization: "[Organization]" }
 - { name: "[Name]", role: Science lead, organization: "[Organization]" }

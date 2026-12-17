@@ -23,7 +23,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Member profiles | `_data/members.yml` |
 | Working groups (page and menu) | `_data/groups.yml` |
 | Resources list on "About" | `_data/entities.yml` |
-| Leadership | `_data/people.yml` |
+| Executive committee | `_data/people.yml` |
 | Upcoming events | `_data/events.yml` |
 | Recent events | `_data/past_events.yml` |
 | Event Response Plan | `event-response-plan.html` |
