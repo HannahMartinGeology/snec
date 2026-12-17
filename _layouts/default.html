@@ -17,7 +17,6 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-{% if site.draft %}<p class="draft-notice">Draft site. Text in [brackets] still needs to be filled in.</p>{% endif %}
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{{ '/' | relative_url }}"><img class="logo" src="{{ '/assets/images/logo-white.svg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="SNEC logo" width="150" height="56"><span>{{ site.name }}</span></a>

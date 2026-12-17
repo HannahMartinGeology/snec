@@ -17,7 +17,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 
 | To change | Edit |
 |---|---|
-| Name, email, address, draft notice, earthquake panel | `_config.yml` |
+| Name, email, address, search engine setting, earthquake panel | `_config.yml` |
 | Home page text | `_data/home.yml` |
 | Programs | `_data/programs.yml` |
 | Member profiles | `_data/members.yml` |
@@ -43,7 +43,7 @@ In `.yml` files, keep the spacing at the start of each line, and keep quotation 
 - [ ] Replace `contact@example.org` in `_config.yml`.
 - [ ] Have the consortium review the mission, programs and membership wording. It was written as a starting point, not taken from an official source.
 - [ ] Delete the example news item in `_posts`.
-- [ ] Set `draft: false` in `_config.yml`. This removes the draft notice and lets search engines list the site.
+- [ ] Set `draft: false` in `_config.yml`. This lets search engines list the site.
 
 ## What it relies on
 

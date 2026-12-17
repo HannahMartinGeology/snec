@@ -13,8 +13,8 @@ description: >-
 email: contact@example.org
 address: "[Mailing address]"
 
-# While draft is true, every page shows a "draft" notice and asks search
-# engines not to list the site. Change to false when you are ready to launch.
+# While draft is true, every page asks search engines not to list the site.
+# Change to false when you are ready to launch.
 draft: true
 
 # The recent earthquakes panel on the home page. Data comes live from the USGS.
