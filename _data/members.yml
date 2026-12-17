@@ -1,6 +1,6 @@
 # People shown on the Members page, in this order.
 #
-# To add someone, copy one block (from "- name" to "link"), paste it below, and fill it in.
+# To add someone, copy one block (from "- name" to "link"), paste it at the end, and fill it in.
 #
 # photo      File name of a picture uploaded to assets/images/members, such as jane-doe.jpg.
 #            Square pictures of about 600 by 600 pixels work best.
@@ -8,44 +8,37 @@
 # interests  A list in square brackets, separated by commas. Keep the quotation marks.
 # link       Optional web page for the person. Leave it blank ("") for none.
 
-- name: "[Member name]"
-  job_title: "[Job title]"
-  company: "[Company or institution]"
-  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+- name: "Prof. Christie Rowe"
+  job_title: "Director"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Earthquake geology", "NV earthquakes"]
   photo: ""
   link: ""
 
-- name: "[Member name]"
-  job_title: "[Job title]"
-  company: "[Company or institution]"
-  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+- name: "William ‘Drew’ Andrews"
+  job_title: "Manager, Geologic Mapping Program"
+  company: "Nevada Bureau of Mines and Geology"
+  interests: ["3D framework delineation", "applied geospatial geology"]
   photo: ""
   link: ""
 
-- name: "[Member name]"
-  job_title: "[Job title]"
-  company: "[Company or institution]"
-  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+- name: "Kyren Bogolub"
+  job_title: "Network Seismologist"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Seismology", "seismic monitoring"]
   photo: ""
   link: ""
 
-- name: "[Member name]"
-  job_title: "[Job title]"
-  company: "[Company or institution]"
-  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+- name: "Jim Brune"
+  job_title: "Emeritus"
+  company: "Nevada Seismological Laboratory"
+  interests: ["Seismology", "earthquake hazards", "source mechanisms"]
   photo: ""
   link: ""
 
-- name: "[Member name]"
-  job_title: "[Job title]"
-  company: "[Company or institution]"
-  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
-  photo: ""
-  link: ""
-
-- name: "[Member name]"
-  job_title: "[Job title]"
-  company: "[Company or institution]"
-  interests: ["[Key interest]", "[Key interest]", "[Key interest]"]
+- name: "Prof. Wenrong Cao"
+  job_title: "Associate Professor"
+  company: "Department of Geological Sciences and Engineering, UNR"
+  interests: ["Structural geology", "tectonics", "numerical geodynamics"]
   photo: ""
   link: ""
