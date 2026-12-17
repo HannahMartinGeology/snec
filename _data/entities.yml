@@ -1,0 +1,14 @@
+# The "Resources" list on the About page: where SNEC members come from.
+# Leave url blank ("") if there is no website.
+- sector: University departments
+  entities:
+    - { name: "Department of Geological Sciences and Engineering (UNR)", url: "https://www.unr.edu/geology" }
+- sector: State programs
+  entities:
+    - { name: "[State program]", url: "" }
+- sector: Public sector
+  entities:
+    - { name: "Nevada Seismological Laboratory", url: "https://www.unr.edu/nevada-seismo-lab" }
+- sector: Private sector
+  entities:
+    - { name: "[Example private institution]", url: "" }
