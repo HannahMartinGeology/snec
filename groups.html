@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Special groups
+title: Working groups
 permalink: /groups/
 intro: Groups of SNEC members who focus on a particular topic.
 ---
-{% for g in site.data.groups %}{% assign c = site.data.members | where: "name", g.chair | first %}<section class="split">
+{% for g in site.data.groups %}{% assign c = site.data.members | where: "name", g.chair | first %}<section class="split" id="{{ g.name | slugify }}">
   <h2>{{ g.name }}</h2>
   <div>
     <p>{{ g.description }}</p>

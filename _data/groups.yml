@@ -1,4 +1,4 @@
-# Special groups. Copy a block to add another group.
+# Working groups. Copy a block to add another group.
 # chair must match a name in members.yml exactly; the photo and job come from there.
 - name: "Event Response Working Group"
   description: "The working group held its kickoff meeting on March 31, 2026, and elected Ben Mason as chair."

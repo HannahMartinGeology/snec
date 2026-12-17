@@ -22,7 +22,8 @@
     <a class="brand" href="{{ '/' | relative_url }}"><img class="logo" src="{{ '/assets/images/logo-white.svg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="SNEC logo" width="150" height="56"><span>{{ site.name }}</span></a>
     <nav aria-label="Main">
       <ul>
-        {% for item in site.data.navigation %}<li><a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% for item in site.data.navigation %}<li{% if item.children or item.children_from %} class="has-menu"{% endif %}><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.url contains item.url %} aria-current="true"{% endif %}>{{ item.title }}</a>{% if item.children or item.children_from %}<button type="button" aria-expanded="false" aria-controls="menu-{{ forloop.index }}" aria-label="More under {{ item.title | escape }}"><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <ul class="submenu" id="menu-{{ forloop.index }}">{% for c in item.children %}<li><a href="{{ c.url | relative_url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.title }}</a></li>{% endfor %}{% if item.children_from == "groups" %}{% for g in site.data.groups %}<li><a href="{{ item.url | relative_url }}#{{ g.name | slugify }}">{{ g.name }}</a></li>{% endfor %}{% endif %}</ul>{% endif %}</li>
         {% endfor %}
       </ul>
     </nav>
@@ -45,5 +46,6 @@
   </div>
 </footer>
 {% if page.url == "/" or page.url == "/about/" %}<script src="{{ '/assets/js/earthquakes.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+<script src="{{ '/assets/js/menu.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

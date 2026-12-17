@@ -1,8 +1,12 @@
 # The menu at the top of every page, in order.
+# "children" adds a drop-down list under an item. The Working groups list fills itself in from groups.yml.
 - { title: About, url: /about/ }
 - { title: Our work, url: /work/ }
 - { title: Members, url: /members/ }
-- { title: Special groups, url: /groups/ }
+- { title: Working groups, url: /groups/, children_from: groups }
 - { title: News and events, url: /news/ }
-- { title: Be prepared, url: /prepare/ }
+- title: Be prepared
+  url: /prepare/
+  children:
+    - { title: Event Response Plan, url: /prepare/event-response-plan/ }
 - { title: Contact, url: /contact/ }

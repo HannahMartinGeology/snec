@@ -45,9 +45,18 @@ a:hover { text-decoration-thickness: 2px; }
 .brand span { text-wrap: balance; min-width: 0; }
 .logo { display: block; height: 4.75rem; width: auto; flex: none; }
 .site-header nav { border-top: 1px solid rgb(255 255 255 / .3); }
-.site-header nav ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; }
+.site-header nav > ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; }
 .site-header nav a { color: #fff; text-decoration: none; padding: .7rem 0; display: block; border-bottom: 2px solid transparent; }
 .site-header nav a:hover, .site-header nav a[aria-current] { border-color: #fff; }
+.has-menu { position: relative; display: flex; align-items: center; }
+.has-menu button { background: none; border: 0; color: #fff; padding: .7rem .5rem; margin-right: -.5rem; cursor: pointer; line-height: 1; }
+.has-menu button svg { display: block; }
+.submenu { display: none; position: absolute; z-index: 10; top: 100%; left: -1rem; min-width: 14rem; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 18px rgb(7 26 51 / .18); }
+.has-menu.open .submenu { display: block; }
+@media (hover: hover) and (min-width: 56.01rem) { .has-menu:hover .submenu { display: block; } }
+.site-header .submenu a { color: var(--ink); padding: .8rem 1rem; border: 0; white-space: nowrap; }
+.site-header .submenu a:hover, .site-header .submenu a[aria-current] { background: var(--granite); }
+.site-header .submenu a:focus-visible { outline-color: var(--lake); outline-offset: -3px; }
 
 /* Home: introduction */
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: end; padding-block: clamp(3rem, 7vw, 6.5rem); }
@@ -92,7 +101,7 @@ a:hover { text-decoration-thickness: 2px; }
 .loaded .data-table tbody tr:hover td { background: var(--granite); }
 .past-quakes .small { margin-top: 1rem; }
 
-/* Special groups */
+/* Working groups */
 .group-chair { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1.5rem; }
 .group-chair img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--granite); }
 .group-chair h3 { font-size: 1.125rem; }
@@ -172,10 +181,15 @@ a:hover { text-decoration-thickness: 2px; }
 .footer-note { grid-column: 1 / -1; font-size: .9375rem; border-top: 1px solid #24406a; padding-top: 1.5rem; }
 
 /* Narrower screens: the menu becomes a bar across the page, under the name */
+@media (max-width: 56rem) {
+  .site-header nav { position: relative; }
+  .has-menu { position: static; }
+  .submenu { left: 0; right: 0; }
+}
 @media (max-width: 40rem) {
   .logo { height: 3.25rem; }
   .brand { font-size: clamp(1.05rem, 4.6vw, 1.5rem); gap: .8rem; }
-  .site-header nav ul { justify-content: flex-start; padding-block: .3rem; }
+  .site-header nav > ul { justify-content: flex-start; padding-block: .3rem; }
   .site-header nav a { padding-block: .4rem; font-size: 1rem; }
 }
 @media (max-width: 56rem) {
