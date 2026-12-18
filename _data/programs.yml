@@ -1,34 +1,25 @@
-# Programs. The name and summary appear on the home page; everything appears on "Our work".
-- id: research
-  name: Hazard research
-  summary: Mapping active faults, dating past earthquakes and estimating how strongly the ground will shake.
-  description: >-
-    Members share field sites, data and results so that studies on either side
-    of the range build on one another. Priorities are set together with the
-    agencies and utilities that use the findings.
-  lead: "[Program lead, organization]"
+# What SNEC does, based on its three goals. The name and summary appear on the home page; everything appears on "Our work".
+- id: education
+  name: Public education and information
+  summary: Sharing clear, reliable earthquake information with the public, schools and the media.
+  description: "[A few sentences on SNEC's outreach: talks, the Great ShakeOut, Day at the Museum, media and public questions after earthquakes.]"
+  lead: "[Lead, organization]"
   activities:
-    - "[Current project or working group]"
-    - "[Current project or working group]"
-- id: data
-  name: Monitoring and shared data
-  summary: Helping members find, combine and use seismic, geodetic and geologic data from across the region.
-  description: >-
-    Earthquake data for the Sierra Nevada is held by several networks in two
-    states. This program points members to the right source and
-    encourages common formats, so that data is ready to use after an earthquake.
-  lead: "[Program lead, organization]"
+    - "[Current activity, for example the Great ShakeOut / Outreach group]"
+    - "[Current activity]"
+- id: connections
+  name: Connecting research and needs
+  summary: Linking researchers with the agencies, utilities and engineers who need their results, and with each other.
+  description: "[A few sentences on how SNEC brings people together: seminars, workshops, field trips and working groups.]"
+  lead: "[Lead, organization]"
   activities:
-    - "[Current project or working group]"
-    - "[Current project or working group]"
-- id: preparedness
-  name: Preparedness and response
-  summary: Working with emergency managers, utilities and schools to plan for the next damaging earthquake.
-  description: >-
-    Mountain communities can be cut off when a single road or power line fails.
-    This program turns research into planning scenarios, exercises and
-    plain-language guidance for the people who live and work here.
-  lead: "[Program lead, organization]"
+    - "[Current activity, for example the seminar series]"
+    - "[Current activity]"
+- id: priorities
+  name: Research priorities
+  summary: Agreeing on the questions about Sierra Nevada earthquakes that most need answering.
+  description: "[A few sentences on how SNEC identifies priorities, for example through the Earthquake Scenarios Working Group and the SiERRa workshop.]"
+  lead: "[Lead, organization]"
   activities:
-    - "[Current project or working group]"
-    - "[Current project or working group]"
+    - "[Current activity]"
+    - "[Current activity]"

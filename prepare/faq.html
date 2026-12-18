@@ -1,0 +1,12 @@
+---
+layout: page
+title: Earthquake questions
+permalink: /prepare/faq/
+intro: Short answers to questions we hear after earthquakes.
+---
+<section>
+  <dl class="faq">
+    {% assign local = 'href="' | append: site.baseurl | append: '/' %}{% for f in site.data.faq %}<div><dt>{{ f.q }}</dt><dd>{{ f.a | replace: 'href="/', local }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>

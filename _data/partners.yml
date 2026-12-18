@@ -1,0 +1,12 @@
+# Logos on the home page and the Partners page. Ask each organization before using its logo.
+# Put logo files in assets/images/partners/ and give the file name; leave logo "" to show the name instead.
+- { name: "University of Nevada, Reno", logo: "", url: "https://www.unr.edu/" }
+- { name: "Nevada Seismological Laboratory", logo: "", url: "https://www.unr.edu/nevada-seismo-lab" }
+- { name: "Nevada Bureau of Mines and Geology", logo: "", url: "https://nbmg.unr.edu/" }
+- { name: "Nevada Geodetic Laboratory", logo: "", url: "https://geodesy.unr.edu/" }
+- { name: "Desert Research Institute", logo: "", url: "https://www.dri.edu/" }
+- { name: "California State University, Fullerton", logo: "", url: "https://www.fullerton.edu/" }
+- { name: "U.S. Geological Survey", logo: "", url: "https://www.usgs.gov/" }
+- { name: "U.S. Bureau of Reclamation", logo: "", url: "https://www.usbr.gov/" }
+- { name: "Terēan", logo: "", url: "https://www.terean.com/" }
+- { name: "[Partner organization]", logo: "", url: "" }

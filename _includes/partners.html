@@ -1,0 +1,4 @@
+<ul class="logos">
+  {% for p in site.data.partners %}<li>{% if p.url != "" %}<a href="{{ p.url }}">{% endif %}{% if p.logo != "" %}<img src="{{ '/assets/images/partners/' | append: p.logo | relative_url }}" alt="{{ p.name | escape }}">{% else %}<span>{{ p.name }}</span>{% endif %}{% if p.url != "" %}</a>{% endif %}</li>
+  {% endfor %}
+</ul>

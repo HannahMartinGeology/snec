@@ -1,0 +1,14 @@
+---
+layout: page
+title: Publications
+permalink: /about/publications/
+intro: Papers, reports and data sets by SNEC members.
+---
+<section>
+  <ol class="pubs">
+    {% for p in site.data.publications %}<li>
+      <p class="pub-title">{% if p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% elsif p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+      <p>{{ p.authors }} ({{ p.year }}). <cite>{{ p.venue }}</cite>.{% if p.doi != "" %} doi:{{ p.doi }}{% endif %}</p>
+    </li>{% endfor %}
+  </ol>
+</section>

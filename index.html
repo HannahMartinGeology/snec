@@ -11,6 +11,14 @@ layout: default
       <a class="button button-quiet" href="{{ h.secondary_button.url | relative_url }}">{{ h.secondary_button.text }}</a></p>
     </div>
   </div>
+  <div class="wrap hero-photo">{% include photo.html file=h.hero_photo alt=h.hero_photo_alt credit=h.hero_photo_credit hint="a wide field photo, for example a team deploying instruments or a view across the range" class="photo-hero" %}</div>
+</section>
+
+<section class="latest" aria-label="Latest">
+  <ul class="wrap">
+    {% for l in h.latest %}<li><span class="latest-label">{{ l.label }}</span>{% if l.url != "" %}<a href="{{ l.url | relative_url }}">{{ l.text }}</a>{% else %}<span>{{ l.text }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
 </section>
 
 <section class="ground" aria-labelledby="quakes-h">
@@ -29,9 +37,40 @@ layout: default
 
 <section class="wrap band">
   <div class="split">
+    <div><h2>{{ h.why_heading }}</h2><p class="lede">{{ h.why_text }}</p></div>
+    <ul class="stats">
+      {% for s in h.stats %}<li>{% if s.url != "" %}<a href="{{ s.url | relative_url }}">{% endif %}<strong>{{ s.value }}</strong><span>{{ s.label }}</span>{% if s.url != "" %}</a>{% endif %}</li>
+      {% endfor %}<li><a href="{{ '/members/' | relative_url }}"><strong>{{ site.data.members.size }}</strong><span>members from universities, agencies and industry</span></a></li>
+      <li><a href="{{ '/groups/' | relative_url }}"><strong>{{ site.data.groups.size }}</strong><span>working groups</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band band-granite">
+  <div class="wrap">
+    <h2>{{ h.serve_heading }}</h2>
+    <ul class="audiences">
+      {% for a in h.audiences %}<li><h3><a href="{{ a.url | relative_url }}">{{ a.name }}</a></h3><p>{{ a.text }}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap band">
+  <div class="split">
     <div><h2>{{ h.work_heading }}</h2><p class="lede">{{ h.work_intro }}</p></div>
     <ul class="program-list">
       {% for p in site.data.programs %}<li><h3><a href="{{ '/work/' | relative_url }}#{{ p.id }}">{{ p.name }}</a></h3><p>{{ p.summary }}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap band band-tight">
+  <div class="split">
+    <div><h2>Working groups</h2><p class="lede">Members work together on topics that need sustained attention.</p></div>
+    <ul class="program-list">
+      {% for g in site.data.groups %}<li><h3><a href="{{ '/groups/' | relative_url }}#{{ g.name | slugify }}">{{ g.name }}</a></h3>{% if g.chair and g.chair contains "[" %}{% else %}<p>Chair: {{ g.chair }}</p>{% endif %}</li>
       {% endfor %}
     </ul>
   </div>
@@ -45,7 +84,13 @@ layout: default
   </div>
 </section>
 
+<section class="wrap band partners-band">
+  <h2>{{ h.partners_heading }}</h2>
+  {% include partners.html %}
+</section>
+
 <section class="wrap band join">
   <div><h2>{{ h.join_heading }}</h2><p class="lede">{{ h.join_text }}</p></div>
-  <p class="actions"><a class="button" href="{{ '/members/' | relative_url }}#join">{{ h.secondary_button.text }}</a></p>
+  <p class="actions"><a class="button" href="{{ h.secondary_button.url | relative_url }}">{{ h.secondary_button.text }}</a>
+  <a class="button button-quiet" href="{% include mailing-list-url.html %}">Join the mailing list</a></p>
 </section>

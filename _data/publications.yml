@@ -1,0 +1,26 @@
+# Papers, reports and data sets by SNEC members, newest first.
+# Copy a block to add one. Leave doi or url blank ("") if there is none.
+- authors: "Bogolub, K. R., Trugman, D. T., Jiang, Y., Hammond, W. C., Smith, K. D., Koehler, R. D., and Rowe, C. D."
+  year: 2025
+  title: "The M 5.7 Parker Butte Earthquake near Yerington, Nevada: Anatomy of a Dual-Plane Rupture in the Walker Lane from High-Precision Relocated Earthquakes, InSAR, GPS, and Strong-Motion Data"
+  venue: "Seismological Research Letters"
+  doi: "10.1785/0220250203"
+  url: ""
+- authors: "Koehler, R. D., and others"
+  year: 2025
+  title: "[Full title]"
+  venue: "Seismica"
+  doi: "10.26443/seismica.v4i2.1702"
+  url: ""
+- authors: "Wesnousky, S. G."
+  year: 2016
+  title: "The Biggest Little Contributions"
+  venue: "Seismological Research Letters"
+  doi: "10.1785/0220160003"
+  url: ""
+- authors: "[Authors]"
+  year: "[Year]"
+  title: "[Title]"
+  venue: "[Journal, report series or data repository]"
+  doi: ""
+  url: ""

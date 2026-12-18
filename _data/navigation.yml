@@ -1,6 +1,13 @@
 # The menu at the top of every page, in order.
 # "children" adds a drop-down list under an item. The Working groups list fills itself in from groups.yml.
-- { title: About, url: /about/ }
+- title: About
+  url: /about/
+  children:
+    - { title: Who we serve, url: /about/who-we-serve/ }
+    - { title: Publications, url: /about/publications/ }
+    - { title: Partners, url: /about/partners/ }
+    - { title: How to join, url: /about/join/ }
+    - { title: Code of conduct, url: /about/code-of-conduct/ }
 - { title: Our work, url: /work/ }
 - { title: Members, url: /members/ }
 - { title: Working groups, url: /groups/, children_from: groups }
@@ -9,4 +16,5 @@
   url: /prepare/
   children:
     - { title: Event Response Plan, url: /prepare/event-response-plan/ }
+    - { title: Earthquake questions, url: /prepare/faq/ }
 - { title: Contact, url: /contact/ }

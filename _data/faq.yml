@@ -1,0 +1,13 @@
+# Questions on the "Earthquake questions" page. Answers can use simple HTML for links.
+- q: "Was that an earthquake?"
+  a: "[Answer: where to check, for example the USGS latest earthquakes map and the Nevada Seismological Laboratory.]"
+- q: "Where do I report shaking I felt?"
+  a: "Tell the U.S. Geological Survey through <a href=\"https://earthquake.usgs.gov/data/dyfi/\">Did You Feel It?</a> Reports from the public help scientists map how strongly the ground shook."
+- q: "Will there be a bigger one?"
+  a: "[Answer to be written and reviewed by SNEC members, pointing to official aftershock forecasts from the USGS and the Nevada Seismological Laboratory.]"
+- q: "Why do some small earthquakes feel so strong?"
+  a: "[Answer: shallow earthquakes and local ground conditions, for example the 2008 Mogul sequence.]"
+- q: "What should I do during an earthquake?"
+  a: "Drop, cover and hold on. See <a href=\"/prepare/\">Be prepared</a> for more."
+- q: "[Question]"
+  a: "[Answer]"

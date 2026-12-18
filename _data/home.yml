@@ -4,7 +4,7 @@ intro: >-
   We bring researchers, public agencies, utilities and communities together
   to understand earthquake hazard along the range and reduce the risk it poses.
 primary_button: { text: See our work, url: /work/ }
-secondary_button: { text: Join the consortium, url: /members/#join }
+secondary_button: { text: Join the consortium, url: /about/join/ }
 
 work_heading: What the consortium does
 work_intro: >-
@@ -15,3 +15,31 @@ join_heading: Work with us
 join_text: >-
   We welcome professionals who want to help reduce earthquake hazard
   in the Sierra Nevada and across Nevada and California.
+
+# Photo at the top of the home page. Put the file in assets/images and give its name.
+hero_photo: ""
+hero_photo_alt: ""
+hero_photo_credit: ""
+
+# "Latest" strip under the opening section. Two or three short items.
+latest:
+  - { label: "Working groups", text: "Ben Mason elected chair of the new Event Response Working Group", url: "/news/ben-mason-chair-event-response/" }
+  - { label: "Lecture", text: "The first Jim Brune Lecture, by Paul Richards of Columbia University", url: "/news/" }
+  - { label: "[Label]", text: "[Announcement, for example a call for members or the spring 2027 seminar schedule]", url: "" }
+
+# "Why the Sierra Nevada" section. Member and working group counts fill themselves in.
+why_heading: Why the Sierra Nevada
+why_text: "[Two or three sentences on why earthquakes here matter: active faults, growing communities, and roads, power and water lines that cross the range.]"
+stats:
+  - { value: "100+", label: "earthquakes of magnitude 5.5 or greater in the region since 1850", url: "/about/#region" }
+  - { value: "[#]", label: "people living in the Reno–Tahoe region", url: "" }
+
+# "Who we serve" section.
+serve_heading: Who we serve
+audiences:
+  - { name: "The public", text: "Preparedness, answers to common questions, and public talks.", url: "/about/who-we-serve/#public" }
+  - { name: "Emergency managers", text: "Field observations and expert advice after an earthquake.", url: "/about/who-we-serve/#emergency-managers" }
+  - { name: "Researchers and students", text: "Publications, seminars and working groups.", url: "/about/who-we-serve/#researchers" }
+  - { name: "Partners and industry", text: "Ways for utilities, firms and agencies to get involved.", url: "/about/who-we-serve/#partners" }
+
+partners_heading: Our members come from
