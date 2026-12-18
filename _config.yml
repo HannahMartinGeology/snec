@@ -12,6 +12,9 @@ description: >-
 # Contact details shown on the Contact page and in the footer.
 email: contact@example.org
 address: "[Mailing address]"
+# Link for "Join the SNEC mailing list" (for example a Google Form or Google Group).
+# Leave empty and the link opens an email to the address above instead.
+mailing_list: ""
 
 # While draft is true, every page asks search engines not to list the site.
 # Change to false when you are ready to launch.

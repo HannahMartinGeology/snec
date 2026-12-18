@@ -37,6 +37,7 @@
     <div class="footer-about">
       <p class="footer-name">{{ site.name }}</p>
       <p>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p class="footer-join"><a class="button button-light" href="{% include mailing-list-url.html %}">Join the SNEC mailing list</a></p>
     </div>
     <ul class="footer-nav">
       {% for item in site.data.navigation %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>

@@ -112,6 +112,9 @@ a:hover { text-decoration-thickness: 2px; }
 .overview .button { margin-top: .75rem; }
 
 .more { margin-top: 1.25rem; }
+.footer-join { margin-top: 1.25rem; }
+.site-footer .button-light, .button-light { background: #fff; color: var(--ink); border-color: #fff; text-decoration: none; }
+.site-footer .button-light:hover, .button-light:hover { background: var(--granite); border-color: var(--granite); color: var(--ink); }
 
 /* Working groups */
 .group-chair { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1.5rem; }

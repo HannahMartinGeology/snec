@@ -17,7 +17,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 
 | To change | Edit |
 |---|---|
-| Name, email, address, search engine setting, earthquake panel | `_config.yml` |
+| Mailing list link (`mailing_list`), name, email, address, search engine setting, earthquake panel | `_config.yml` |
 | Home page text | `_data/home.yml` |
 | Programs | `_data/programs.yml` |
 | Member profiles | `_data/members.yml` |
