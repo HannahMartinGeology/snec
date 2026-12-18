@@ -2,11 +2,19 @@
 layout: page
 title: Event Response Plan
 permalink: /prepare/event-response-plan/
-intro: How the consortium responds after a significant earthquake.
+banner: false
+# To add a photo, put it in assets/images and give its file name here, with a short description.
+image: ""
+image_alt: ""
+image_credit: ""
 ---
-<section>
-  <div class="prose">
-    <p>[Add the Event Response Plan here.]</p>
-  </div>
-</section>
-<p><a href="{{ '/prepare/' | relative_url }}">Back to Be prepared</a></p>
+<article class="overview">
+  <h1>Event response</h1>
+  {% if page.image != "" %}<figure>
+    <img src="{{ '/assets/images/' | append: page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+    {% if page.image_credit != "" %}<figcaption>{{ page.image_credit }}</figcaption>{% endif %}
+  </figure>{% endif %}
+  <p class="lede">When a damaging earthquake strikes the Sierra Nevada or western Nevada, SNEC's Event Response Working Group helps the consortium act quickly. Many of our members live and work in the region, so field teams can often reach an earthquake area within hours.</p>
+  <p>In the first days after an earthquake, members collect perishable data before it is lost: surface ruptures and cracks, landslides and other ground failures, and changes in springs and wells. Teams deploy temporary seismometers and strong-motion instruments to record aftershocks, resurvey GPS sites to measure how the ground keeps moving, and fly drones to map ruptures in three dimensions, while satellite radar adds a wider view within about a week. Alongside the science, the group supports the agencies that lead the response, including the Nevada Seismological Laboratory, the Nevada Division of Emergency Management, the California Geological Survey and county emergency managers, and helps share clear information with the public about aftershocks and hazards such as landslides and rockfall.</p>
+  <p><a class="button" href="{{ '/groups/' | relative_url }}#event-response-working-group">Meet the Event Response Working Group</a></p>
+</article>

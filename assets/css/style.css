@@ -101,6 +101,16 @@ a:hover { text-decoration-thickness: 2px; }
 .loaded .data-table tbody tr:hover td { background: var(--granite); }
 .past-quakes .small { margin-top: 1rem; }
 
+/* Event response overview */
+.overview { max-width: 46rem; padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.overview h1 { font-size: clamp(2rem, 1.5rem + 1.8vw, 2.75rem); }
+.overview figure { margin: 1.75rem 0 0; }
+.overview figure img { display: block; width: 100%; height: auto; }
+.overview figcaption { margin-top: .5rem; font-size: .875rem; color: var(--muted); }
+.overview p { margin-top: 1.25rem; }
+.overview .lede { margin-top: 1.75rem; }
+.overview .button { margin-top: .75rem; }
+
 /* Working groups */
 .group-chair { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1.5rem; }
 .group-chair img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--granite); }
