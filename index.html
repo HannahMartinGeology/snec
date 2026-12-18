@@ -41,7 +41,7 @@ layout: default
   <div class="wrap two-up">
     <div><h2>News</h2>{% include news.html limit=3 %}</div>
     <div><h2>Upcoming events</h2>{% include events.html list=site.data.events %}
-    {% if site.data.past_events.size > 0 %}<h2 class="second">Recent events</h2>{% include events.html list=site.data.past_events %}{% endif %}</div>
+    {% if site.data.past_events.size > 0 %}<h2 class="second">Recent events</h2>{% include events.html list=site.data.past_events limit=4 %}<p class="more"><a href="{{ '/news/' | relative_url }}">All news and events</a></p>{% endif %}</div>
   </div>
 </section>
 

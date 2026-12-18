@@ -111,6 +111,8 @@ a:hover { text-decoration-thickness: 2px; }
 .overview .lede { margin-top: 1.75rem; }
 .overview .button { margin-top: .75rem; }
 
+.more { margin-top: 1.25rem; }
+
 /* Working groups */
 .group-chair { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1.5rem; }
 .group-chair img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--granite); }

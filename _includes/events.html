@@ -1,6 +1,6 @@
 {% assign list = include.list %}{% if list and list.size > 0 %}
 <ul class="entries">
-  {% for e in list %}<li>
+  {% for e in list limit: include.limit %}<li>
     <p class="entry-date">{{ e.date }}</p>
     <p class="entry-title">{% if e.url and e.url != "" %}<a href="{% if e.url contains "://" %}{{ e.url }}{% else %}{{ e.url | relative_url }}{% endif %}">{{ e.name }}</a>{% else %}{{ e.name }}{% endif %}</p>
     {% if e.location and e.location != "" %}<p>{{ e.location }}</p>{% endif %}
