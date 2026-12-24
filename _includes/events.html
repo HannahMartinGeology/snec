@@ -5,6 +5,7 @@
     <p class="entry-title">{% if e.url and e.url != "" %}<a href="{% if e.url contains "://" %}{{ e.url }}{% else %}{{ e.url | relative_url }}{% endif %}">{{ e.name }}</a>{% else %}{{ e.name }}{% endif %}</p>
     {% if e.location and e.location != "" %}<p>{{ e.location }}</p>{% endif %}
     {% if e.description and e.description != "" %}<p>{{ e.description }}</p>{% endif %}
+    {% if e.video and e.video != "" %}<p><a href="{{ e.video }}" aria-label="Watch the recording: {{ e.name | escape }}">Watch the recording</a></p>{% endif %}
   </li>{% endfor %}
 </ul>
 {% else %}<p class="entries">No events are scheduled right now. New dates will be posted here.</p>{% endif %}

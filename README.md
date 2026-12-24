@@ -25,7 +25,7 @@ Open a file on github.com, click the pencil icon, edit, and click **Commit chang
 | Resources list on "About" | `_data/entities.yml` |
 | Executive committee | `_data/people.yml` |
 | Upcoming events | `_data/events.yml` |
-| Recent events | `_data/past_events.yml` |
+| Recent events and talks (including links to recordings) | `_data/past_events.yml` |
 | Event Response Plan | `event-response-plan.html` |
 | Links on "Be prepared" | `_data/resources.yml` |
 | Earthquake map and table on "About" | `past_earthquakes` in `_config.yml` (smallest magnitude, first year). `_data/past_earthquakes.yml` is a short backup list, shown only if the USGS is unavailable. |

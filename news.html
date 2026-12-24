@@ -6,5 +6,7 @@ permalink: /news/
 <div class="two-up">
   <section><h2>News</h2>{% include news.html limit=100 %}</section>
   <section><h2>Upcoming events</h2>{% include events.html list=site.data.events %}
-    {% if site.data.past_events.size > 0 %}<h2 class="second">Recent events</h2>{% include events.html list=site.data.past_events %}{% endif %}</section>
+    {% assign talks = site.data.past_events | where: "type", "talk" %}{% assign other_events = site.data.past_events | where_exp: "e", "e.type != 'talk'" %}
+    {% if talks.size > 0 %}<h2 class="second" id="talks">Talks</h2>{% include events.html list=talks %}{% endif %}
+    {% if other_events.size > 0 %}<h2 class="second">Recent events</h2>{% include events.html list=other_events %}{% endif %}</section>
 </div>
