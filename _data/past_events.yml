@@ -1,19 +1,33 @@
 # Recent events, newest first. Move an event here from events.yml once it has passed.
+#
+# type    Add the line "type: talk" to a lecture, seminar or talk. The News and events page then lists it
+#         under "Talks" instead of "Recent events". The home page shows the newest of both.
+# video   Optional link to a recording, such as a YouTube address. It adds a "Watch the recording" link.
+- name: "USGS ANSS Lecture: Prof. Christie Rowe (Nevada Seismological Laboratory)"
+  date: "December 2026"
+  location: ""
+  description: "Christie Rowe, Director of the Nevada Seismological Laboratory, gave the U.S. Geological Survey's Advanced National Seismic System (ANSS) Lecture."
+  url: ""
+  video: ""
+  type: talk
 - name: "First Jim Brune Lecture: Paul Richards (Columbia University)"
   date: "[November 30 or December 14], 2026, 4 p.m."
   location: "DMSC 120, University of Nevada, Reno"
   description: "The first lecture in a series honoring Jim Brune."
   url: ""
+  type: talk
 - name: "Seminar: Ben Mason (UNR Department of Geological Sciences and Engineering)"
   date: "November 23, 2026, 4 p.m."
   location: "DMSC 120, University of Nevada, Reno"
   description: ""
   url: ""
+  type: talk
 - name: "Seminar: Prof. Selcuk Toprak on post-earthquake ground failures and infrastructure"
   date: "October 26, 2026"
   location: "University of Nevada, Reno"
   description: "SNEC members attended a seminar by Prof. Selcuk Toprak, Professor and Chair of the Department of Civil Engineering at Gebze Technical University, Türkiye. He presented findings from field investigations of ground failures and infrastructure performance after the 2023 Türkiye and 2010–2011 Christchurch earthquakes, including how water supply systems performed and recovered after the 2023 Türkiye earthquakes."
   url: "/news/toprak-seminar/"
+  type: talk
 - name: "2026 SCEC SiERRa Workshop"
   date: "October 20–22, 2026"
   location: "University of Nevada, Reno Lake Tahoe Campus"
@@ -24,6 +38,7 @@
   location: "DMSC 120, University of Nevada, Reno"
   description: ""
   url: ""
+  type: talk
 - name: "Day at the Museum"
   date: "October 17, 2026"
   location: "University of Nevada, Reno"
@@ -39,16 +54,19 @@
   location: ""
   description: ""
   url: ""
+  type: talk
 - name: "Seminar: Graham Kent (Nevada Seismological Laboratory) on Axial Volcano"
   date: "August 31, 2026"
   location: ""
   description: ""
   url: ""
+  type: talk
 - name: "Talk: The 1915 M7 Pleasant Valley, Nevada, earthquake"
   date: "August 12, 2026"
   location: ""
   description: "Steve Wesnousky spoke to SNEC about the large earthquake that shook north-central Nevada late on the night of October 2, 1915. He tells the story in his 2016 article, <a href=\"https://doi.org/10.1785/0220160003\">The Biggest Little Contributions</a> (<cite>Seismological Research Letters</cite>)."
   url: ""
+  type: talk
 - name: "Tour of the Ormat geothermal plant"
   date: "June 18, 2026"
   location: "South Reno"
@@ -64,6 +82,7 @@
   location: ""
   description: "SNEC members attended Prof. Griffiths' lecture on the factor of safety and the probability of failure as measures of slope safety."
   url: "/news/griffiths-terzaghi-lecture/"
+  type: talk
 - name: "Meeting and coffee hour"
   date: "March 23, 2026"
   location: ""
