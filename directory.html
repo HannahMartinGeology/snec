@@ -1,0 +1,16 @@
+---
+layout: page
+title: Directory
+permalink: /directory/
+intro: Find a member of the consortium by name, organization or area of interest.
+---
+<section>
+  <table class="data-table directory">
+    <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Organization</th><th scope="col">Key interests</th></tr></thead>
+    <tbody>
+    {% for m in site.data.members %}<tr><th scope="row">{% if m.link and m.link != "" %}<a href="{{ m.link }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</th><td>{{ m.job_title }}</td><td>{{ m.company }}</td><td>{{ m.interests | join: ", " }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="more"><a href="{{ '/members/' | relative_url }}">See members with photos</a></p>
+</section>
