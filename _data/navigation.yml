@@ -1,4 +1,5 @@
-# The menu at the top of every page, in order.
+# The large tabs in the main banner at the top of every page, in order.
+# The slim band of links above them is in top_navigation.yml.
 # "children" adds a drop-down list under an item. The Working groups list fills itself in from groups.yml.
 - title: About
   url: /about/
@@ -17,4 +18,4 @@
   children:
     - { title: Event Response Plan, url: /prepare/event-response-plan/ }
     - { title: Earthquake questions, url: /prepare/faq/ }
-- { title: Contact, url: /contact/ }
+- { title: Support SNEC, url: /support/ }

@@ -1,0 +1,7 @@
+# The slim band of links at the very top of every page, in order.
+# The larger tabs below it are in navigation.yml.
+- { title: Home, url: / }
+- { title: Partner With Us, url: /partner-with-us/ }
+- { title: Directory, url: /directory/ }
+- { title: For Journalists, url: /journalists/ }
+- { title: Contact, url: /contact/ }
